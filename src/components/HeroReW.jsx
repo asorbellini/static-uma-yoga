@@ -6,8 +6,9 @@ const VideoRetreat = React.lazy(() => import("./VideoRetreat.jsx"));
 const VideoRetreatMobile = React.lazy(() => import("./VideoRetreatMobile.jsx"))
 
 function HeroReW() {
-    const [mobile, setMobile] = useState(false)
-    const [tablet, setTablet] = useState(false)
+    // Lazy init so phones never mount (and download) the desktop video first
+    const [mobile, setMobile] = useState(() => typeof window !== 'undefined' && window.innerWidth < 768)
+    const [tablet, setTablet] = useState(() => typeof window !== 'undefined' && window.innerWidth >= 768 && window.innerWidth < 1024)
     
     useEffect(() => {
       const checkDevice = () => {

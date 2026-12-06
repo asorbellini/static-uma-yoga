@@ -25,8 +25,8 @@ const NotFound = lazy(() => import("./pages/NotFound.jsx"))
 function App() {
   return (
     <HelmetProvider>
-      <SEO />
       <Router>
+        <SEO />
         <ScrollToTopOnRouteChange />
         <Header />
         <Suspense fallback={<PageLoading />}>

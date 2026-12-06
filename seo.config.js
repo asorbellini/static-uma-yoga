@@ -37,8 +37,8 @@ export default {
     organization: {
       '@type': 'Organization',
       name: 'UMĀ Yoga Project',
-      url: 'https://umayogaproject.com',
-      logo: 'https://umayogaproject.com/UMA.svg',
+      url: 'https://www.umayogaproject.com',
+      logo: 'https://www.umayogaproject.com/UMA.svg',
       description: "Umā è un movimento. Uno spazio in cui il corpo diventa un percorso, il respiro si trasforma in saggezza e la comunità si crea attraverso l' esperienza condivisa.",
       address: {
         '@type': 'PostalAddress',

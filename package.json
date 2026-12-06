@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "prebuild": "npm run events:check",
+    "prebuild": "npm run events:check && npm run sitemap",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
@@ -19,7 +19,8 @@
     "format": "prettier --write \"src/**/*.{js,jsx,ts,tsx,json,css,md}\"",
     "type-check": "tsc --noEmit",
     "prepare": "husky install",
-    "events:check": "node scripts/validate-events.mjs"
+    "events:check": "node scripts/validate-events.mjs",
+    "sitemap": "node scripts/generate-sitemap.mjs"
   },
   "dependencies": {
     "@hcaptcha/react-hcaptcha": "^1.12.1",
