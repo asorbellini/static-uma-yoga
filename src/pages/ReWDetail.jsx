@@ -61,10 +61,16 @@ function ReWDetail(){
                                 <p className="textDetail text-red-600 font-bold drop-shadow-sm p-2">SOLD OUT</p>
                             </div>
                             }
+                            {/* Blurred backdrop fills the frame so any cover ratio fits without cropping */}
+                            <img
+                            src={RW.image}
+                            alt=""
+                            aria-hidden="true"
+                            className="hidden md:block absolute inset-0 w-full h-full object-cover scale-110 blur-2xl opacity-70" />
                             <img
                             src={RW.image}
                             alt={RW.title}
-                            className="w-full h-full object-fill md:object-cover object-center" />
+                            className="relative w-full h-full object-contain object-center" />
                         </div>
                     </div>
                     <div className="flex items-center justify-center w-full py-2">
