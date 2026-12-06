@@ -5,10 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "prebuild": "npm run events:check && npm run sitemap",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "optimize": "node scripts/optimize.js",
+    "photos:add": "node scripts/add-photos.mjs",
+    "photos:optimize": "node scripts/add-photos.mjs --reoptimize",
     "analyze": "npm run build && npx vite-bundle-analyzer dist",
     "lighthouse": "npx lhci autorun",
     "test": "jest",
@@ -16,7 +18,9 @@
     "test:coverage": "jest --coverage",
     "format": "prettier --write \"src/**/*.{js,jsx,ts,tsx,json,css,md}\"",
     "type-check": "tsc --noEmit",
-    "prepare": "husky install"
+    "prepare": "husky install",
+    "events:check": "node scripts/validate-events.mjs",
+    "sitemap": "node scripts/generate-sitemap.mjs"
   },
   "dependencies": {
     "@hcaptcha/react-hcaptcha": "^1.12.1",
@@ -53,6 +57,7 @@
     "pa11y-ci": "^4.0.1",
     "postcss": "^8.5.4",
     "prettier": "^3.0.0",
+    "sharp": "^0.35.6",
     "vite": "^6.3.5",
     "vite-bundle-analyzer": "^0.8.0"
   }

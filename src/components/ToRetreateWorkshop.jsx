@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react"
-import ToRetreateWorkshopImage from "../assets/images/ToRWImage.png"
+import ToRetreateWorkshopImage from "../assets/images/ToRWImage.webp"
 import { useRevealOnScroll } from "../hooks/useRevealHook.jsx"
 
 function ToRetreateWorkshop(){
@@ -58,7 +58,7 @@ function ToRetreateWorkshop(){
                         >
                         <img
                             src={ToRetreateWorkshopImage}
-                            alt="Uma members"
+                            alt="Tre membri di UMĀ abbracciati ammirano la Red Valley in Cappadocia"
                             className="w-full h-auto object-cover"
                         />
                         </div>

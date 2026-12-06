@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://umayogaproject.com/sitemap.xml
+Sitemap: https://www.umayogaproject.com/sitemap.xml

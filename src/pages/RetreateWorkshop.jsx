@@ -9,11 +9,17 @@ function ImageCardGlass({event}) {
     <div className="w-full h-full flex flex-col">
         {/* Mobile: imagen arriba, card debajo */}
         <div className="block sm:hidden shadow-lg shadow-verdeBosque rounded-2xl">
-            <div className="block sm:hidden w-full min-h-fit max-h-[280px] rounded-t-2xl overflow-hidden">
+            <div className="block sm:hidden relative w-full h-[280px] rounded-t-2xl overflow-hidden">
+                <img
+                src={event?.image}
+                alt=""
+                aria-hidden="true"
+                className="absolute inset-0 w-full h-full object-cover scale-110 blur-xl opacity-70"
+                />
                 <img
                 src={event?.image}
                 alt={event?.title}
-                className="w-full h-full object-cover"
+                className="relative w-full h-full object-contain"
                 />
             </div>
             <div className="block sm:hidden w-full">
@@ -42,11 +48,17 @@ function ImageCardGlass({event}) {
         </div>
         {/* Tablet: imagen y card lado a lado */}
         <div className="hidden sm:flex lg:hidden flex-col items-center rounded-2xl">
-            <div className="w-full h-[200px] rounded-t-2xl overflow-hidden">
+            <div className="relative w-full h-[280px] rounded-t-2xl overflow-hidden">
+                <img
+                    src={event?.image}
+                    alt=""
+                    aria-hidden="true"
+                    className="absolute inset-0 w-full h-full object-cover scale-110 blur-xl opacity-70"
+                />
                 <img
                     src={event?.image}
                     alt={event?.title}
-                    className="w-full h-full object-cover"
+                    className="relative w-full h-full object-contain"
                 />
             </div>
             <div className="w-full bg-verdeOliva bg-opacity-80 backdrop-blur-xl rounded-b-2xl p-4 flex flex-col justify-between">
@@ -73,7 +85,7 @@ function ImageCardGlass({event}) {
         {/* Desktop: imagen de fondo y card superpuesta */}
         <div className="hidden lg:block relative w-full min-h-[400px] max-h-[550px] aspect-video rounded-2xl shadow-lg group overflow-hidden">
             <div
-                className="absolute inset-0 bg-center bg-contain bg-repeat opacity-30 z-10"
+                className="absolute inset-0 bg-center bg-cover scale-110 blur-2xl opacity-70 z-10"
                 style={{ backgroundImage: `url(${event?.image})`}}
             />
             {/* Fondo principal en cover */}

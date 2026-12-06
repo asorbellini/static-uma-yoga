@@ -19,7 +19,7 @@
         "cost":"",
         "image":"/images/eventsCover/SpiritoGuerriero.webp",
         "subtitle":"navakarana yoga retreat",
-        "smallDescription":"",
+        "smallDescription":"Fai esperienza del tuo spirito guerriero per abbracciare la tua integrità, sviluppare fermezza e coraggio e connetterti con il tuo cuore di fuoco.",
         "description":[
             {"type":"p","text":["Ognuno di noi ha commesso degli errori.","Ognuno di noi ha ferito ed è stato ferito.","Ognuno di noi ha tradito la fiducia di qualcuno ed ha perso la fiducia in qualcuno.","Ognuno di noi ha amato senza essere stato ricambiato.","Ognuno di noi ha rifiutato l’amore di qualcuno.","Ognuno di noi ha pronunciato parole che provenivano dall’ego.","Ognuno di noi si è sentito perso.","Ed è proprio in quel momento di smarrimento atroce che qualcosa in noi vibra.","Che qualcosa brucia","Non si è Eroi o Guerrieri solo se si è perfetti, solo se non si sbaglia mai.","Anzi.","Ognuno di noi ha pensato di non meritarsi un momento di felicità. Ed è proprio per questo che ognuno di noi è un Guerriero. Perché nonostante tutto siamo qui a metterci in gioco, perché nonostante tutto abbiamo il coraggio di guardare nella nostra oscurità."]},
             {"type":"p","text":["Fai esperienza del tuo spirito guerriero","per abbracciare la tua integrità,","sviluppare fermezza e coraggio,"," migliorare l'autodisciplina,","coltivare benevolenza e compassione,","riscoprire il senso dell'onore,","connetterti con il tuo cuore di fuoco."]}
@@ -27,6 +27,7 @@
         "quote":[],
         "hosts":["Alba Muzzarelli", "Tiziano Sorbellini","Diletta Muzzarelli"],
         "soldout":false,
+        "imagesGallery":[],
         "reviews":[
             {
                 "author":"Arianna",
@@ -54,14 +55,15 @@
         },
         "cost":"€50",
         "image":"/images/eventsCover/NavakaranaWorkshop.webp",
-        "subtitle":"",
-        "smallDescription":"",
+        "subtitle":"Workshop di Navakaraṇa Vinyāsa aperto a tutti",
+        "smallDescription":"Questo workshop tratterà gli elementi essenziali per iniziare lo studio e la pratica di Navakaraṇa vinyāsa.",
         "description":[
             {"type":"p","text":["Questo workshop tratterà gli elementi essenziali per iniziare lo studio e la pratica di Navakaraṇa vinyāsa.","I praticanti verranno introdotti agli aspetti più importanti della pratica fino alla scoperta dei principi essenziali della metodologia Navakaraṇa e verranno guidati dalle basi del vinyāsa allo sviluppo della cinestesia e del controllo su movimenti e posture più complesse.", "Questo workshop e aperto a tutti, dai principianti ai praticanti piu avanzati."]}
         ],
         "quote":[],
         "hosts":["Flow Move Studio","Diletta Muzzarelli"],
         "soldout":false,
+        "imagesGallery":[],
         "reviews":[]
     },
     {
@@ -102,6 +104,7 @@
         }],
         "hosts":["Alba Muzzarelli", "Tiziano Sorbellini", "Vibrant Kundalini"],
         "soldout":false,
+        "imagesGallery":[],
         "reviews":[]
     },
     {
@@ -226,6 +229,7 @@
         "quote":[],
         "hosts":["Alba Muzzarelli", "Diletta Muzzarelli", "Tiziano Sorbellini"],
         "soldout":false,
+        "imagesGallery":[],
         "reviews":[]
     },
     {
@@ -341,7 +345,7 @@
                 {"question":"Riceverò un attestato?", "answer":"Sì, tutti i partecipanti riceveranno un Certificato di Partecipazione."}
                 ]},
             {"type":"br"},
-            {"type":"subtitle","text":["⚠️Non è incluso:"]},
+            {"type":"subtitle","text":"⚠️Non è incluso:"},
             {"type":"ul","items":[
                 "Trasporto da e per Gubbio.",
                 "Pasti extra non specificati nel programma.",
@@ -405,6 +409,399 @@
         "quote":[],
         "hosts":["Alba Muzzarelli", "Diletta Muzzarelli", "Tiziano Sorbellini"],
         "soldout":false,
+        "imagesGallery":[],
+        "reviews":[]
+    },
+    {
+        "id":9,
+        "type":"retreat",
+        "slug":"tapas-ritiro-intensivo-2026",
+        "title":"TAPAS",
+        "dateStart":"2026-10-23",
+        "timeStart":"17:00",
+        "dateEnd":"2026-10-25",
+        "timeEnd":"14:00",
+        "location":{
+            "place":"Casa Sangam",
+            "city":"Gubbio",
+            "region":"Umbria",
+            "country":"Italia",
+            "url":"https://www.casasangam.com/",
+            "maps":"https://maps.app.goo.gl/2uiDZY6r4r6z47xf6"
+        },
+        "cost":"",
+        "image":"/images/eventsCover/Tapas2026Retreat.webp",
+        "subtitle":"Potenzia la pratica, coltiva la presenza",
+        "smallDescription":"Un’esperienza intensiva rivolta a praticanti in buono stato di salute che desiderano approfondire la dimensione tecnica e trasformativa della pratica.",
+        "description":[
+            {
+                "type":"p",
+                "text":[
+                    "Un’esperienza intensiva rivolta a praticanti in buono stato di salute che desiderano approfondire la dimensione tecnica e trasformativa della pratica.",
+                    "Attraverso workshop mirati e sessioni di conditioning lavoreremo su transizioni complesse come press, jump through e pincha mayūra, esplorando forza, controllo e consapevolezza."
+                ]
+            },
+            {
+                "type":"br"
+            },
+            {
+                "type":"subtitle",
+                "text":"Cosa imparerai:"
+            },
+            {
+                "type":"ul",
+                "items":[
+                    "Le chiavi biomeccaniche per eseguire con controllo il jump through",
+                    "Come costruire forza funzionale per il press through, sviluppando stabilità in core, spalle e flessori dell’anca",
+                    "Tecniche di equilibrio, allineamento e approccio progressivo a pincha mayūra (l’inversione sugli avambracci)",
+                    "Strategie di conditioning mirato per potenziare mobilità, forza e consapevolezza del corpo in movimento",
+                    "L’arte del passaggio sospeso: quando la tecnica incontra la leggerezza",
+                    "Come superare blocchi fisici e mentali attraverso pratiche specifiche che uniscono precisione tecnica e ascolto interiore",
+                    "Strumenti per integrare queste competenze nella tua pratica quotidiana in modo intelligente e sicuro"
+                ]
+            },
+            {
+                "type":"br"
+            },
+            {
+                "type":"subtitle",
+                "text":"Perché partecipare:"
+            },
+            {
+                "type":"ul",
+                "items":[
+                    "Perché desideri immergerti in un ritiro intensivo e totalizzante, dove ogni dettaglio della pratica è curato con precisione",
+                    "Perché vuoi raffinare la tecnica e acquisire strumenti concreti per rendere la tua pratica più consapevole, stabile e potente",
+                    "Perché cerchi un’esperienza formativa, in cui il lavoro fisico si integra con l’intelligenza del movimento e la profondità emotiva",
+                    "Perché vuoi dedicare tempo e attenzione a te stessə, affrontando sfide fisiche e interiori in un contesto sicuro e guidato",
+                    "Perché vuoi superare i tuoi limiti con metodo, allenando forza, controllo e fiducia",
+                    "Perché senti il bisogno di trasformare il tuo modo di praticare, rendendolo più integrato, profondo e personale"
+                ]
+            },
+            {
+                "type":"br"
+            },
+            {
+                "type":"subtitle",
+                "text":"L’esperienza include:"
+            },
+            {
+                "type":"ul",
+                "items":[
+                    "Soggiorno: pernottamento e pensione completa presso Casa Sangam, Via S. M. Maddalena 06024, Gubbio (Perugia)",
+                    "Utilizzo della śālā “Spazio Luce”",
+                    "Tè e tisane",
+                    "Tutte le pratiche e attività sotto la guida degli insegnanti",
+                    "Gadget omaggio",
+                    "Certificato di partecipazione"
+                ]
+            },
+            {
+                "type":"br"
+            },
+            {
+                "type":"subtitle",
+                "text":"FAQ – Domande frequenti:"
+            },
+            {
+                "type":"ol",
+                "items":[
+                    {
+                        "question":"È adatto a principianti?",
+                        "answer":"No, il ritiro è indicato a praticanti con un minimo di esperienza nello yoga dinamico e in buono stato di salute."
+                    },
+                    {
+                        "question":"Posso partecipare se non pratico regolarmente inversioni?",
+                        "answer":"Sì, le tecniche saranno spiegate con varianti e progressioni adatte a diversi livelli, purché tu sia in buona salute."
+                    },
+                    {
+                        "question":"Quanto è intensa la pratica?",
+                        "answer":"Molto intensa. È previsto un lavoro quotidiano che alterna sessioni tecniche, conditioning e pratiche somatiche."
+                    },
+                    {
+                        "question":"Cosa devo portare?",
+                        "answer":"Il tuo tappetino, eventuali supporti personali e abbigliamento comodo per la pratica."
+                    },
+                    {
+                        "question":"Riceverò un attestato?",
+                        "answer":"Sì, tutti i partecipanti riceveranno un Certificato di Partecipazione."
+                    }
+                ]
+            },
+            {
+                "type":"br"
+            },
+            {
+                "type":"subtitle",
+                "text":"⚠️Non è incluso:"
+            },
+            {
+                "type":"ul",
+                "items":[
+                    "Trasporto da e per Gubbio.",
+                    "Pasti extra non specificati nel programma.",
+                    "Caffè (costo aggiuntivo in loco di €1 a cialda)."
+                ]
+            }
+        ],
+        "quote":[],
+        "hosts":[
+            "Alba Muzzarelli",
+            "Diletta Muzzarelli",
+            "Tiziano Sorbellini"
+        ],
+        "soldout":true,
+        "imagesGallery":[],
+        "reviews":[]
+    },
+    {
+        "id":10,
+        "type":"retreat",
+        "slug":"viaggio-yoga-cappadocia-2027",
+        "title":"VIAGGIO YOGA IN CAPPADOCIA",
+        "dateStart":"2027-06-25",
+        "timeStart":"18:00",
+        "dateEnd":"2027-06-28",
+        "timeEnd":"10:00",
+        "location":{
+            "place":"Göreme",
+            "city":"Göreme",
+            "region":"Cappadocia",
+            "country":"Turkey",
+            "url":"",
+            "maps":"https://maps.app.goo.gl/Tpvnbu9F5dF1FDo67"
+        },
+        "cost":"",
+        "image":"/images/eventsCover/ViaggioYogaCappadocia2027.webp",
+        "subtitle":"Immergiti in una terra che sembra sospesa tra mito e infinito.",
+        "smallDescription":"Con UMĀ, ogni ritiro è un viaggio interiore, un’esperienza profondamente umana.",
+        "description":[
+            {
+                "type":"p",
+                "text":[
+                    "Con <b>UMĀ</b>, ogni ritiro è un viaggio interiore, un’esperienza profondamente umana.",
+                    "La nostra forza è la <b>famiglia che creiamo insieme</b>: persone che arrivano da sole e ripartono con un nuovo cerchio di amicizie autentiche, nate da presenza, condivisione ed emozione."
+                ]
+            },
+            {
+                "type":"subtitle",
+                "text":"Un’esperienza che esiste solo qui"
+            },
+            {
+                "type":"p",
+                "text":[
+                    "Conosciamo la Cappadocia in modo intimo.",
+                    "Ti porteremo in luoghi fuori dal tempo, lontani dai circuiti turistici, per vivere momenti che non si trovano nelle guide: una valle segreta al tramonto, la quiete lunare dei camini di fata, il silenzio che precede l’alba quando il cielo si riempie di mongolfiere."
+                ]
+            },
+            {
+                "type":"p",
+                "text":[
+                    "E poi, l’esperienza più iconica: <b>volare sospesa tra cielo e terra</b>, attraversando il primo bagliore del giorno.",
+                    "Non un’attrazione, ma un vero passaggio interiore."
+                ]
+            },
+            {
+                "type":"subtitle",
+                "text":"Le nostre pratiche"
+            },
+            {
+                "type":"p",
+                "text":[
+                    "Sotto la guida dei fondatori di UMĀ <em>— due insegnanti di yoga e un’insegnante di somatica/teatro —</em> vivrai pratiche che non troverai altrove:"
+                ]
+            },
+            {
+                "type":"ul",
+                "items":[
+                    "<b>Navakaraṇa Vinyasa</b>: un rituale in movimento, fluido e potente, radicato nella tradizione ma raro e prezioso.",
+                    "<b>Anubhūti</b>: un percorso somatico ed esperienziale che parla direttamente al corpo-emozione.",
+                    "Meditazioni, respirazione, pratiche del mattino per tornare al tuo centro."
+                ]
+            },
+            {
+                "type":"p",
+                "text":[
+                    "Tutto il ritiro è pensato per condurti a <b>un’espansione del corpo, dell’energia e della visione.</b>"
+                ]
+            },
+            {
+                "type":"subtitle",
+                "text":"Cosa è incluso"
+            },
+            {
+                "type":"ul",
+                "items":[
+                    "Volo in mongolfiera all’alba.",
+                    "Pratiche quotidiane di Navakaraṇa, Anubhūti e meditazione",
+                    "Cerimonie di apertura e chiusura",
+                    "Escursioni guidate nella natura lunare della Cappadocia (tra cui: città sotterranea di Kaymakli, Ihlara Valley, Pigeon Valley, monastero di Selime, punto panoramico di Uchisar, fabbrica dell’onice, trekking nella Red Valley)",
+                    "Alloggio in <b>boutique hotel selezionato</b>, autentico e curato nei dettagli",
+                    "<b>Stanze doppie o triple</b>",
+                    "Colazione quotidiana",
+                    "Cena tradizionale di apertura",
+                    "Pranzo di sabato 26",
+                    "Cena tradizionale di chiusura",
+                    "Menu vegano o vegetariano disponibile",
+                    "Momenti di integrazione, condivisione e crescita"
+                ]
+            },
+            {
+                "type":"subtitle",
+                "text":"Non incluso"
+            },
+            {
+                "type":"ul",
+                "items":[
+                    "Volo aereo",
+                    "Bevande extra",
+                    "Pasti non menzionati",
+                    "Assicurazione di viaggio"
+                ]
+            },
+            {
+                "type":"subtitle",
+                "text":"Perché scegliere UMĀ"
+            },
+            {
+                "type":"p",
+                "text":[
+                    "Perché non offriamo solo un programma.",
+                    "Offriamo uno <b>spazio sicuro</b>, una <b>guida esperta</b> e un’esperienza costruita con cura, radicata nella nostra profonda conoscenza di questa terra.",
+                    "Perché qui non sei una partecipante: <b>sei parte di una comunità che cresce insieme.</b>"
+                ]
+            },
+            {
+                "type":"p",
+                "text":[
+                    "<b>Scrivici per ricevere il programma completo</b>: ti risponderemo con tutte le informazioni di cui hai bisogno e ti aiuteremo a capire se questo viaggio è quello giusto per te."
+                ]
+            }
+        ],
+        "quote":[],
+        "hosts":[
+            "Alba Muzzarelli",
+            "Diletta Muzzarelli",
+            "Tiziano Sorbellini"
+        ],
+        "soldout":false,
+        "imagesGallery":[],
+        "reviews":[]
+    },
+    {
+        "id":11,
+        "type":"retreat",
+        "slug":"viaggio-yoga-marocco-2027",
+        "title":"VIAGGIO YOGA IN MAROCCO",
+        "dateStart":"2027-05-21",
+        "timeStart":"18:00",
+        "dateEnd":"2027-05-24",
+        "timeEnd":"10:00",
+        "location":{
+            "place":"Medina di Marrakech",
+            "city":"Marrakech",
+            "region":"Marrakech-Safi",
+            "country":"Marocco",
+            "url":"",
+            "maps":""
+        },
+        "cost":"",
+        "image":"/images/eventsCover/ViaggioYogaMarocco2027.webp",
+        "subtitle":"La magia ti aspetta!",
+        "smallDescription":"Ci ritroveremo a praticare nel patio del nostro riad, usciremo tra i vicoli della Medina e attraverseremo l’Atlante fino alle mura color terra di Aït Ben Haddou.",
+        "description":[
+            {
+                "type":"p",
+                "text":[
+                    "Il nostro ritiro comincia tra i vicoli della <b>Medina di Marrakech</b>.",
+                    "È qui che, varcata la soglia del riad, troverai quella che sarà la nostra casa per tutto il weekend."
+                ]
+            },
+            {
+                "type":"p",
+                "text":[
+                    "Il <b>riad sarà interamente riservato al nostro gruppo</b> e, una volta arrivati, ci sarà tempo per sistemarsi, curiosare un po’ e riprendersi dal viaggio."
+                ]
+            },
+            {
+                "type":"p",
+                "text":[
+                    "Ci ritroveremo poi per il <b>cerchio di apertura</b>, in cui praticheremo insieme <b>Navakaraṇa Vinyāsa</b> e <b>Anubhūti</b>.",
+                    "Sarà il nostro primo incontro sul tappetino, il momento in cui cominceremo a conoscerci attraverso il movimento e l’ascolto."
+                ]
+            },
+            {
+                "type":"p",
+                "text":[
+                    "Dopo la pratica ci aspetterà una <b>cena marocchina nel riad</b>. Ci siederemo tutti alla stessa tavola, tra piatti profumati di spezie, racconti di viaggio e quelle prime conversazioni che fanno venire voglia di restare a tavola ancora un po’."
+                ]
+            },
+            {
+                "type":"subtitle",
+                "text":"Pratica & Esplorazione"
+            },
+            {
+                "type":"p",
+                "text":[
+                    "Ci sveglieremo con una pratica di <b>Navakaraṇa Vinyāsa</b> nel <b>patio del nostro riad</b>, mentre la luce del mattino filtra dall’alto. Dopo colazione, avrai <b>tempo libero fino a dopo pranzo</b> per prendere confidenza con Marrakech al tuo ritmo. Potrai curiosare tra le botteghe dei souk, concederti un hammam o fermarti su una terrazza per un tè alla menta prima di scegliere dove pranzare.",
+                    "<b>Nel pomeriggio ci ritroveremo per un tour guidato di Marrakech.</b> Attraverseremo insieme i vicoli della Medina e le botteghe dei souk, ascoltando le storie di chi conosce la città da vicino e scoprendo dettagli che al primo giro possono sfuggire.",
+                    "<b>La cena sarà libera.</b> Potrai ritrovarti con chi hai conosciuto durante il ritiro, scegliere un tavolo sui tetti della Medina o lasciarti guidare dai profumi delle bancarelle di <b>Jema el-Fna</b>, quando la piazza si accende per la sera."
+                ]
+            },
+            {
+                "type":"subtitle",
+                "text":"Alla scoperta di Aït Ben Haddou, il villaggio fortificato"
+            },
+            {
+                "type":"p",
+                "text":[
+                    "Cominceremo la giornata nel patio del riad con una <b>pratica morbida di Navakaraṇa Vinyāsa</b>. Poi lasceremo Marrakech e il viaggio sarà già parte della scoperta. Attraverseremo le montagne dell’<b>Alto Atlante</b>, salendo tra i tornanti fino al <b>passo di Tizi n’Tichka</b>. Lungo la strada potremo fermarci nei punti panoramici per goderci la vista sulle vallate e fare una pausa con il <b>pranzo al sacco</b> preparato dal nostro riad."
+                ]
+            },
+            {
+                "type":"p",
+                "text":[
+                    "Ad aspettarci ci sarà <b>Aït Ben Haddou</b>, un villaggio fortificato in terra cruda, patrimonio mondiale UNESCO. Varcate le mura, esploreremo i vicoli che salgono tra le case e le torri color ocra. Alcuni scorci potrebbero sembrarti familiari. Proprio qui sono state girate alcune scene de Il Gladiatore e GOT."
+                ]
+            },
+            {
+                "type":"p",
+                "text":[
+                    "Dopo la visita ci sarà un po’ di <b>tempo libero</b> per girare ancora tra i vicoli o fermarsi a guardare il panorama. Poi riprenderemo la strada verso Marrakech, dove ci aspetterà una <b>cena marocchina privata nel riad</b>. Ci ritroveremo tutti alla stessa tavola, con il tempo di raccontarci quello che ci è rimasto negli occhi."
+                ]
+            },
+            {
+                "type":"subtitle",
+                "text":"L’ultimo risveglio a Marrakech"
+            },
+            {
+                "type":"p",
+                "text":[
+                    "Inizieremo la nostra ultima mattina insieme con una pratica di Navakaraṇa Vinyāsa nel patio del riad.",
+                    "Dai tappetini passeremo al cerchio di chiusura, uno spazio intimo per condividere, integrare e ringraziare, dando forma all’esperienza interiore maturata in questi giorni.",
+                    "Ci aspetterà poi una ricca colazione, l’ultima tutti insieme attorno alla stessa tavola, prima di chiudere le valigie e partire per l’aeroporto."
+                ]
+            },
+            {
+                "type":"subtitle",
+                "text":"La magia ti aspetta!"
+            },
+            {
+                "type":"p",
+                "text":[
+                    "Ci ritroveremo a praticare nel patio del nostro riad, usciremo tra i vicoli della Medina e attraverseremo l’Atlante fino alle mura color terra di Aït Ben Haddou.",
+                    "Tra una pratica al mattino e una cena tutti insieme, ci prenderemo il tempo di conoscere un posto nuovo e di conoscerci un po’ di più.",
+                    "Ti aspettiamo a Marrakech."
+                ]
+            }
+        ],
+        "quote":[],
+        "hosts":[
+            "Alba Muzzarelli",
+            "Diletta Muzzarelli",
+            "Tiziano Sorbellini"
+        ],
+        "soldout":true,
         "imagesGallery":[],
         "reviews":[]
     }
