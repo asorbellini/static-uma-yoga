@@ -62,6 +62,22 @@ uma/
 └── config files       # Configuraciones de build
 ```
 
+## Adding photos to the gallery
+
+The home carousel ("Ultimi eventi") is driven by `src/data/gallery.json`: the array order is the carousel order.
+
+1. Run the command with one or more images or folders (jpg, jpeg, png, webp, avif, tiff):
+
+   ```bash
+   npm run photos:add -- ./new-photos
+   ```
+
+   Each photo gets the next free number and is written to `src/assets/images/LastRetreats/` as `LRxxfull.webp` (longest side 2560px, quality 82) and `LRxx400px.webp` (thumbnail, longest side 400px). Existing files are never overwritten.
+2. Fill in the `alt` text (in Italian) of the new entries in `src/data/gallery.json`.
+3. Reorder the entries in `src/data/gallery.json` if desired.
+
+`npm run photos:optimize` re-encodes existing full-size images that are larger than 2560px or 1MB, keeping a file only when the result is smaller.
+
 ## 📱 Responsive Design
 
 - **Mobile First**: Diseño optimizado para móviles
