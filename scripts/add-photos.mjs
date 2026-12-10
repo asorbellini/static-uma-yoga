@@ -163,7 +163,8 @@ async function addPhotos(args) {
   }
   console.log(`\nNext steps:`)
   console.log(`  1. Fill in the "alt" texts (in Italian) for ${added.map((a) => a.id).join(", ")} in src/data/gallery.json`)
-  console.log(`  2. Reorder the entries in src/data/gallery.json if desired (array order = carousel order)`)
+  console.log(`  2. Add the English and Spanish "alt" texts in src/data/i18n/{en,es}/gallery.json (keyed by id; Italian is shown until then)`)
+  console.log(`  3. Reorder the entries in src/data/gallery.json if desired (array order = carousel order)`)
 }
 
 async function reoptimize() {

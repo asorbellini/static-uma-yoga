@@ -1,11 +1,13 @@
 import React, { Suspense, useState, useEffect } from "react";
 import { ComponentLoading } from "./LoadingFootPrints.jsx";
+import { useTranslation } from "react-i18next";
 import { Wave } from "../components/Icons.jsx";
 
 const VideoRetreat = React.lazy(() => import("./VideoRetreat.jsx"));
 const VideoRetreatMobile = React.lazy(() => import("./VideoRetreatMobile.jsx"))
 
 function HeroReW() {
+    const { t } = useTranslation(["events", "common"])
     // Lazy init so phones never mount (and download) the desktop video first
     const [mobile, setMobile] = useState(() => typeof window !== 'undefined' && window.innerWidth < 768)
     const [tablet, setTablet] = useState(() => typeof window !== 'undefined' && window.innerWidth >= 768 && window.innerWidth < 1024)
@@ -27,7 +29,7 @@ function HeroReW() {
             <div className="absolute top-0 left-0 w-full h-full bg-black/30 z-10"/> 
             <div className="flex items-center justify-center z-20 pt-16 md:pt-20">
                 <h1 className="textTitleSection uppercase text-center text-white">
-                    RETREAT & WORKSHOP
+                    {t("heroTitle")}
                 </h1>
             </div>
             <div className="flex-1 flex items-center justify-center px-2 md:px-12 w-full z-20">
@@ -49,11 +51,11 @@ function HeroReW() {
                 <h2 className="title p-2 text-white"><span className="uppercase">expand beyond your</span><span className="text-3xl lg:text-4xl italic font-handwriting tracking-wider items-center">self</span></h2>
                 <a 
                     href="#uma-retreat"
-                    aria-label="Vai alla sezione successiva"
+                    aria-label={t("common:a11y.nextSection")}
                     className="hidden md:block btn-scopri group group-hover:*"
                 >
                     <button className="textButton">
-                    SCOPRI
+                    {t("common:actions.discover")}
                     </button>
           </a>
             </div>

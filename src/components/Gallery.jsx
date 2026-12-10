@@ -1,9 +1,11 @@
 
 import { useState, useRef, useEffect } from "react"
+import { useTranslation } from "react-i18next"
 import { CloseIcon, NextSlideArrow, PrevSlideArrow, ZoomIcon } from "./Icons.jsx"
 import LazyImage from "./LazyImage.jsx"
 
 const HorizontalGallery = ({ images = [] }) => {
+  const { t } = useTranslation()
   const [currentIndex, setCurrentIndex] = useState(0)
   const [lightboxOpen, setLightboxOpen] = useState(false)
   const [lightboxImage, setLightboxImage] = useState(null)
@@ -244,7 +246,7 @@ const HorizontalGallery = ({ images = [] }) => {
                 <LazyImage
                   thumbnailSrc={image.thumbnail?.src || image.src}
                   fullSizeSrc={image.fullSize?.src || image.src}
-                  alt={image.alt || `Imagen ${index + 1}`}
+                  alt={image.alt || t("gallery.imageFallbackAlt", { number: index + 1 })}
                   className="w-full h-48 sm:h-56 md:h-64 lg:h-72 object-cover rounded-lg shadow-lg transition-all duration-300 group-hover:shadow-xl"
                   lazyOptions={{
                     threshold: 0.1,
@@ -272,7 +274,7 @@ const HorizontalGallery = ({ images = [] }) => {
               <button
                 onClick={prevSlide}
                 className="absolute left-2 md:left-4 top-1/2 transform -translate-y-1/2 bg-white/90 hover:bg-white text-oscuro rounded-full p-2 md:p-3 shadow-lg transition-all duration-300 hover:scale-110 z-30"
-                aria-label="Fotografia precedente"
+                aria-label={t("gallery.previousPhoto")}
               >
                 <PrevSlideArrow />
               </button>
@@ -280,7 +282,7 @@ const HorizontalGallery = ({ images = [] }) => {
               <button
                 onClick={nextSlide}
                 className="absolute right-2 md:right-4 top-1/2 transform -translate-y-1/2 bg-white/90 hover:bg-white text-oscuro rounded-full p-2 md:p-3 shadow-lg transition-all duration-300 hover:scale-110 z-30"
-                aria-label="Fotografia prossima"
+                aria-label={t("gallery.nextPhoto")}
               >
                 <NextSlideArrow />
               </button>
@@ -298,7 +300,7 @@ const HorizontalGallery = ({ images = [] }) => {
                 className={`inset-0 h-2 rounded-full transition-all duration-300 ${
                   index === currentIndex ? "bg-oscuro w-6" : "bg-oscuro/30 hover:bg-oscuro/60 w-2"
                 }`}
-                aria-label={`Fotografia ${index + 1}`}
+                aria-label={t("gallery.photoNumber", { number: index + 1 })}
               />
             ))}
           </div>
@@ -312,7 +314,7 @@ const HorizontalGallery = ({ images = [] }) => {
             <button
               onClick={closeLightbox}
               className="absolute top-4 right-4 bg-white/20 hover:bg-white/60 text-white rounded-full p-3 transition-all duration-300 z-10"
-              aria-label="Chiudere"
+              aria-label={t("gallery.close")}
             >
               <CloseIcon />
             </button>
@@ -346,7 +348,7 @@ const HorizontalGallery = ({ images = [] }) => {
                   setCurrentIndex(prevIndex) // Actualizar el índice del carrusel
                 }}
                 className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/40 hover:bg-white/60 text-white rounded-full p-3 transition-all duration-300"
-                aria-label="Precedente"
+                aria-label={t("gallery.previous")}
               >
                 <PrevSlideArrow />
               </button>
@@ -358,7 +360,7 @@ const HorizontalGallery = ({ images = [] }) => {
                   setCurrentIndex(nextIndex) // Actualizar el índice del carrusel
                 }}
                 className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/40 hover:bg-white/60 text-white rounded-full p-3 transition-all duration-300"
-                aria-label="Prossimo"
+                aria-label={t("gallery.next")}
               >
                 <NextSlideArrow />
               </button>

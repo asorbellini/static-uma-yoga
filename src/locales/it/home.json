@@ -1,0 +1,20 @@
+{
+  "hero": {
+    "title": "BENVENUTI A UMĀ",
+    "intro": "Umā è un movimento. Uno spazio in cui il <i>corpo</i> diventa un <i>percorso</i>, il respiro si trasforma in saggezza e la comunità si crea attraverso l' <i>esperienza condivisa</i>.",
+    "tagline": "Esploriamo, ci trasformiamo, ci <bold>espandiamo</bold> - oltre i limiti, oltre le storie, <bold>oltre il sé</bold>."
+  },
+  "summary": {
+    "whoWeAre": "CHI SIAMO",
+    "whatWeDo": "COSA FACCIAMO",
+    "retreatsTitle": "RETREAT E WORKSHOP",
+    "retreatsText": "Creiamo esperienze che nutrono corpo e coscienza: retreat immersivi, workshop tematici e percorsi che intrecciano filosofia, pratica fisica e introspezione.",
+    "imageAlt": "Cosa Facciamo",
+    "trainingsTitle": "FORMAZIONI",
+    "trainingsText": "La Formazione per insegnanti nel metodo Navakaraṇa guidata da Alba e Diletta, è un viaggio di trasformazione profonda: un percorso tecnico, esperienziale e iniziatico che unisce biomeccanica, respiro, ritmo e suono.",
+    "trainingsButton": "SCOPRI TUTTO SULLE FORMAZIONI",
+    "latestEvents": "ULTIMI EVENTI",
+    "reviewsTitle": "DICONO DI NOI",
+    "brandsTitle": "CHI CI HA SCELTO"
+  }
+}

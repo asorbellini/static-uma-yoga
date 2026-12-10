@@ -1,11 +1,13 @@
 import { useParams } from "react-router-dom";
 import { Suspense } from "react";
+import { useTranslation } from "react-i18next";
 import {getTextDate} from "../constants/index.js"
-import retreats from "../data/retreats.json"
+import { useRetreats } from "../hooks/useRetreats.js"
 import { ComponentLoading } from "../components/LoadingFootPrints.jsx";
 import HorizontalGallery from "../components/Gallery.jsx";
 import ReviewsCarrousel from "../components/ReviewsCarrousel.jsx";
 import NewsLetter from "../components/NewsLetter.jsx";
+import { useLocalizedPath, useDateLocale } from "../hooks/useLanguage.js";
 
 const renderers = {
     p: (d) => (
@@ -40,9 +42,13 @@ const renderers = {
 }
 
 function ReWDetail(){
+    const { t } = useTranslation(["events", "common"])
+    const localizePath = useLocalizedPath()
+    const retreats = useRetreats()
+    const dateLocale = useDateLocale()
     const { type, slug } = useParams();
     const RW = retreats.find(rw => rw.type === type && rw.slug == slug);
-    if (!RW) return <p>RWname no encontrado</p>;
+    if (!RW) return <p>{t("detail.notFound")}</p>;
     const today = new Date()
     const eventoPasado = new Date(RW.dateEnd + "T23:59:59") < today
     return (
@@ -52,7 +58,7 @@ function ReWDetail(){
                 <div className="flex flex-col items-center justify-between text-white h-screen max-h-screen pt-12 md:pt-20">
                     {eventoPasado && 
                     <div className="p-4 bg-terracota text-white text-center rounded w-full max-w-2xl">
-                    Questo evento è passato.
+                    {t("detail.pastEvent")}
                     </div>}
                     <div className="relative h-full w-full max-w-4xl aspect-auto justify-items-center rounded-2xl flex items-center justify-center ">
                         <div className="relative w-full aspect-[auto] md:aspect-[16/10] max-h-[70vh] rounded-2xl overflow-hidden shadow-2xl">
@@ -77,7 +83,7 @@ function ReWDetail(){
                         <a href="#detail" 
                         className="btn-scopri group group-hover:*">
                             <button type="button" className="textButton">
-                                SCOPRI
+                                {t("common:actions.discover")}
                             </button>
                         </a>
                     </div>
@@ -89,8 +95,8 @@ function ReWDetail(){
                         }
                         <h3 className="subtitle text-center pb-2 font-light  text-white drop-shadow-text">
                         {RW?.dateStart === RW?.dateEnd 
-                            ? `${getTextDate(RW?.dateStart)}` 
-                            : `Dal ${getTextDate(RW?.dateStart)} - ${getTextDate(RW?.dateEnd)}`}
+                            ? `${getTextDate(RW?.dateStart, dateLocale)}` 
+                            : t("detail.dateRange", { start: getTextDate(RW?.dateStart, dateLocale), end: getTextDate(RW?.dateEnd, dateLocale) })}
                         </h3>
                         <h3 className="subtitle text-center pb-2 font-light italic text-white drop-shadow-text">
                             {RW?.location?.url.length > 0 
@@ -122,34 +128,34 @@ function ReWDetail(){
                         </div>
                         {!eventoPasado && 
                             <div className="flex justify-self-center py-2">
-                                <a href="/contatti">
+                                <a href={localizePath("/contatti")}>
                                     <button className="btn-primary bg-terracota hover:opacity-80 border-terracota hover:border-terracota transition-all duration-500 ">
-                                        <p className="textButton">RICHIEDI INFORMAZIONI</p>
+                                        <p className="textButton">{t("common:actions.requestInfo")}</p>
                                     </button>
                                 </a>
                             </div>
                         }
                         <div className="flex flex-col md:flex-row py-4 space-y-2 space-x-2">
                             <div className="flex-1 space-y-1 justify-items-start">
-                                <h3 className="font-serif text-white text-base font-light uppercase tracking-wider  drop-shadow-text">Dettagli</h3>
+                                <h3 className="font-serif text-white text-base font-light uppercase tracking-wider  drop-shadow-text">{t("detail.details")}</h3>
                                 {RW?.dateStart === RW?.dateEnd 
-                                    ? <p className="font-sans text-white text-base font-light"><strong>Giorno:</strong>{`Giorno: ${getTextDate(RW?.dateStart)}, dalle ${RW?.timeStart} alla ${RW?.timeEnd}`}</p>
+                                    ? <p className="font-sans text-white text-base font-light"><strong>{t("detail.dayLabel")} </strong>{t("detail.daySchedule", { date: getTextDate(RW?.dateStart, dateLocale), start: RW?.timeStart, end: RW?.timeEnd })}</p>
                                     : (<>
-                                        <p className="font-sans text-white text-base font-light"><strong>Inizio: </strong>{`${getTextDate(RW?.dateStart)}, ${RW?.timeStart}`}</p>
-                                        <p className="font-sans text-white text-base font-light"><strong>Fine: </strong>{`${getTextDate(RW?.dateEnd)}, ${RW?.timeEnd}`}</p>
+                                        <p className="font-sans text-white text-base font-light"><strong>{t("detail.startLabel")} </strong>{`${getTextDate(RW?.dateStart, dateLocale)}, ${RW?.timeStart}`}</p>
+                                        <p className="font-sans text-white text-base font-light"><strong>{t("detail.endLabel")} </strong>{`${getTextDate(RW?.dateEnd, dateLocale)}, ${RW?.timeEnd}`}</p>
                                     </>)
                                 }
-                                <p className="font-sans text-white text-base font-light"><strong>Luogo: </strong>
+                                <p className="font-sans text-white text-base font-light"><strong>{t("detail.placeLabel")} </strong>
                                 {RW?.location?.url.length > 0 ? (<a href={RW?.location?.url} target="_blank" rel="noopener noreferrer" className="hover:underline">{RW?.location?.place}</a>) : <span>{RW?.location?.place}</span>}, {RW?.location?.city}, {RW?.location?.region}, {RW?.location?.country} 
                                 {RW?.location?.maps.length > 0 && (<a href={RW?.location?.maps}  target="_blank" rel="noopener noreferrer" className="underline hover:text-dorado cursor-pointer">+ Google Maps</a>)}</p>
-                                <p className="font-sans text-white text-base font-light drop-shadow-text"><strong>Categoria: </strong>
+                                <p className="font-sans text-white text-base font-light drop-shadow-text"><strong>{t("detail.categoryLabel")} </strong>
                                     {RW?.type
-                                    ? RW.type.charAt(0).toUpperCase()+RW.type.slice(1)
+                                    ? t(`types.${RW.type}`, { defaultValue: RW.type.charAt(0).toUpperCase() + RW.type.slice(1) })
                                     : ""}
                                 </p>
                             </div>
                             <div className="flex-1 justify-items-start">
-                                <h3 className="font-serif text-white text-base font-light drop-shadow-text uppercase tracking-wider text-start">ORGANIZZATORI</h3>
+                                <h3 className="font-serif text-white text-base font-light drop-shadow-text uppercase tracking-wider text-start">{t("detail.organizers")}</h3>
                                 {RW?.hosts.map((host,index) => (
                                     <p key={index} className="font-sans text-white text-base font-light space-y-1">{host}</p>
                                 ))}  

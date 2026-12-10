@@ -1,6 +1,13 @@
 import { Helmet } from "react-helmet-async";
 import { useLocation } from "react-router-dom";
 import seoConfig from "../../seo.config.js";
+import {
+  DEFAULT_LANGUAGE,
+  LANGUAGE_META,
+  SUPPORTED_LANGUAGES,
+  getAlternatePath,
+  getLanguageFromPath,
+} from "../i18n/languages.js";
 
 const SITE_ORIGIN = seoConfig.canonical.baseUrl.replace(/\/+$/, "");
 
@@ -15,15 +22,25 @@ const buildCanonicalUrl = (pathname) => {
 };
 
 export default function SEO() {
-  const { meta, openGraph, twitter, structuredData, canonical } = seoConfig;
+  const { meta, openGraph, twitter, structuredData, canonical, localized } = seoConfig;
   const { pathname } = useLocation();
+  const lang = getLanguageFromPath(pathname);
   const canonicalUrl = buildCanonicalUrl(pathname);
+  const texts = localized?.[lang] ?? localized?.[DEFAULT_LANGUAGE] ?? {};
+  const title = texts.title ?? meta.title;
+  const description = texts.description ?? meta.description;
+  const ogLocale = texts.locale ?? LANGUAGE_META[lang].ogLocale;
+  const alternates = SUPPORTED_LANGUAGES.map((alternateLang) => ({
+    lang: alternateLang,
+    href: buildCanonicalUrl(getAlternatePath(pathname, alternateLang)),
+  }));
+  const defaultAlternate = alternates.find((alternate) => alternate.lang === DEFAULT_LANGUAGE);
 
   return (
-    <Helmet>
+    <Helmet htmlAttributes={{ lang }}>
       {/* Meta básicos */}
-      <title>{meta.title}</title>
-      <meta name="description" content={meta.description} />
+      <title>{title}</title>
+      <meta name="description" content={description} />
       <meta name="keywords" content={meta.keywords} />
       <meta name="author" content={meta.author} />
       <meta name="robots" content={meta.robots} />
@@ -33,21 +50,30 @@ export default function SEO() {
       {/* Canonical */}
       {canonical.enabled && <link rel="canonical" href={canonicalUrl} />}
 
+      {/* Language alternates */}
+      {alternates.map((alternate) => (
+        <link key={alternate.lang} rel="alternate" hrefLang={alternate.lang} href={alternate.href} />
+      ))}
+      <link rel="alternate" hrefLang="x-default" href={defaultAlternate.href} />
+
       {/* Open Graph */}
       <meta property="og:type" content={openGraph.type} />
       <meta property="og:url" content={canonicalUrl} />
       <meta property="og:title" content={openGraph.title} />
-      <meta property="og:description" content={openGraph.description} />
+      <meta property="og:description" content={description} />
       <meta property="og:image" content={toAbsoluteUrl(openGraph.image)} />
       <meta property="og:site_name" content={openGraph.siteName} />
-      <meta property="og:locale" content={openGraph.locale} />
+      <meta property="og:locale" content={ogLocale} />
+      {SUPPORTED_LANGUAGES.filter((alternateLang) => alternateLang !== lang).map((alternateLang) => (
+        <meta key={alternateLang} property="og:locale:alternate" content={LANGUAGE_META[alternateLang].ogLocale} />
+      ))}
 
       {/* Twitter */}
       <meta name="twitter:card" content={twitter.card} />
       <meta name="twitter:site" content={twitter.site} />
       <meta name="twitter:creator" content={twitter.creator} />
       <meta name="twitter:title" content={twitter.title} />
-      <meta name="twitter:description" content={twitter.description} />
+      <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={toAbsoluteUrl(twitter.image)} />
 
       {/* JSON-LD */}

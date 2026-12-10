@@ -1,22 +1,24 @@
 
 import { useState, useEffect, useRef } from "react"
+import { useTranslation } from "react-i18next"
 import { redirect, useParams } from "react-router-dom"
-import members from "../data/members.json"
+import { useMembers } from "../hooks/useMembers.js"
 import { Wave, ArrowUp, InstagramIcon, CloseIcon } from "../components/Icons"
 import ToRetreateWorkshop from "../components/ToRetreateWorkshop.jsx"
 import ScrollToTop from "../components/ScrollToTop.jsx"
 import imageUrlNavakaranaVinyasa from "../assets/images/NavakaranaVinyasa.png"
+import { useLocalizedPath } from "../hooks/useLanguage.js";
 
-const ExpandableButton = ({ title, children}) => {
+const ExpandableButton = ({ title, children, openOnDesktop = false }) => {
     const [isOpen, setIsOpen] = useState(false)
     const [contentHeight, setContentHeight] = useState(0)
     const width = window.innerWidth
     const contentRef = useRef(null)
     useEffect(() => {
-        if (title === "Biografia" && width >= 768) {
+        if (openOnDesktop && width >= 768) {
             setIsOpen(true);
         }
-        }, [title, width]);
+        }, [openOnDesktop, width]);
     useEffect(() => {
         if (contentRef.current) {
         setContentHeight(contentRef.current.scrollHeight)
@@ -59,6 +61,9 @@ const ExpandableButton = ({ title, children}) => {
 
 
 function MemberDetail(){
+    const { t } = useTranslation(["members", "common"])
+    const localizePath = useLocalizedPath()
+    const members = useMembers()
     const { memberName } = useParams();
     const member = members.find(m => m.memberName === memberName);
 
@@ -97,10 +102,10 @@ function MemberDetail(){
                             {memberName != "tiziano-sorbellini" 
                                 ? <>
                                     <p className="textDetail text-white">{member.smallDescription}</p>
-                                    <ExpandableButton title="Formazione" children={member.training} />
+                                    <ExpandableButton title={t("training")} children={member.training} />
                                 </>
-                                : <ExpandableButton title="Biografia" children={member.description} />}
-                            <h2 className="subtitle uppercase text-white">Seguimi su</h2>
+                                : <ExpandableButton title={t("biography")} children={member.description} openOnDesktop />}
+                            <h2 className="subtitle uppercase text-white">{t("followMe")}</h2>
                             <a href={member.socialMedia?.instagram} target="_blank" rel="noopener noreferrer">
                                 <button type="button">
                                     <InstagramIcon fillColor="#ffffff" />
@@ -109,7 +114,7 @@ function MemberDetail(){
                             {(member?.classes || member?.projects) &&
                             <div className="hidden md:flex md:justify-center md:items-start md:w-full">
                                 <a href={member?.classes ? "#classi" : "#proposte"} className="btn-scopri text-white textButton z-30" >
-                                    SCOPRI {member?.classes ? "LE MIE CLASSI" : "I MIEI PROPOSTE"}
+                                    {member?.classes ? t("discoverClasses") : t("discoverProposals")}
                                 </a>
                             </div>}
                         </div>
@@ -122,7 +127,7 @@ function MemberDetail(){
             {member?.classes 
                 ? (<section className="bg-claro px-6 md:px-16 pb-8" id="classi">
                         <div className="w-full items-center justify-between max-w-7xl mx-auto">
-                            <h3 className="title drop-shadow-none uppercase text-center py-2">{`Pratica con me online e a ${memberName == "alba-muzzarelli" ? "Milano" : "Napoli"}`}</h3>
+                            <h3 className="title drop-shadow-none uppercase text-center py-2">{t("practiceWithMe", { city: t(memberName == "alba-muzzarelli" ? "cities.milan" : "cities.naples") })}</h3>
                                 <div className="relative grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 justify-items-center mb-8 ">
                                 {member?.classes?.map((classi, index) => (
                                 <div key={`${classi.title}-${index}`} className="w-full flex justify-center">
@@ -134,7 +139,7 @@ function MemberDetail(){
                                     role="button"
                                     tabIndex={0}
                                     aria-expanded={expandedIndex === index}
-                                    aria-label={`${classi?.title} - click per detalles`}
+                                    aria-label={t("classDetails", { title: classi?.title })}
                                     onKeyDown={(e) => {
                                         if (e.key === "Enter" || e.key === " ") {
                                         e.preventDefault()
@@ -169,7 +174,7 @@ function MemberDetail(){
                                             <button
                                                 onClick={() => setExpandedIndex(null)}
                                                 className="absolute top-3 right-3 p-2 bg-white/50 hover:bg-white/90 rounded-full transition-colors active:bg-white focus:outline-none focus:ring-2 focus:ring-white z-20"
-                                                aria-label="Chiudere description"
+                                                aria-label={t("closeDescription")}
                                             >
                                                 <CloseIcon />
                                             </button>
@@ -193,7 +198,7 @@ function MemberDetail(){
                                                     <button
                                                         onClick={() => setExpandedIndex(null)}
                                                         className="p-2 hover:bg-white/10 rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-white"
-                                                        aria-label="Chiudere description"
+                                                        aria-label={t("closeDescription")}
                                                     >
                                                         <CloseIcon />
                                                     </button>
@@ -213,9 +218,9 @@ function MemberDetail(){
                                 ))}
                             </div>
                             <div className="justify-self-center pt-4">
-                                <a href="/contatti">
+                                <a href={localizePath("/contatti")}>
                                     <button className="btn-primary">
-                                        <p className="textButton">RICHIEDI INFORMAZIONI</p>
+                                        <p className="textButton">{t("common:actions.requestInfo")}</p>
                                     </button>
                                 </a>
                             </div>
@@ -223,11 +228,11 @@ function MemberDetail(){
                     </section>)
             : (<section className="bg-claro px-6 md:px-16 pb-8" id="proposte">
                 <div className="w-full items-center justify-between">
-                    <h3 className="title drop-shadow-none uppercase text-center">I miei proposte</h3>
+                    <h3 className="title drop-shadow-none uppercase text-center">{t("myProposals")}</h3>
                     <div className="flex flex-col sm:flex-row gap-3 mt-4">
                         {member?.projects?.books?.map((book, index) => (
                             <div key={index+1} className="flex-1 sm:basis-1/4 lg:flex-1 hover:scale-105 relative group ">
-                                <a href={`/anubhuti#proposte`}>
+                                <a href={localizePath(`/anubhuti#proposte`)}>
                                     <div className="flex flex-col items-center justify-center">
                                         <img
                                         src={book?.image?.url}
@@ -241,7 +246,7 @@ function MemberDetail(){
                         )}
                         {member?.projects?.podcast &&
                             <div className="flex-1 sm:basis-1/4 lg:flex-1 hover:scale-105 relative group ">
-                                <a href={`/anubhuti#proposte`}>
+                                <a href={localizePath(`/anubhuti#proposte`)}>
                                     <div className="flex flex-col items-center justify-center">
                                         <img
                                         src={member?.projects?.podcast?.image?.url}

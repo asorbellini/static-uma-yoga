@@ -1,8 +1,12 @@
 import { useState, useEffect, useRef } from "react"
+import { useTranslation } from "react-i18next"
 import ToRetreateWorkshopImage from "../assets/images/ToRWImage.webp"
 import { useRevealOnScroll } from "../hooks/useRevealHook.jsx"
+import { useLocalizedPath } from "../hooks/useLanguage.js";
 
 function ToRetreateWorkshop(){
+    const { t } = useTranslation()
+    const localizePath = useLocalizedPath()
     const [isVisible, setIsVisible] = useState(false)
     const [isMobile, setIsMobile] = useState(false)
     const sectionRef = useRef(null)
@@ -34,15 +38,15 @@ function ToRetreateWorkshop(){
                         }`}
                     >
                         <h2 className="title text-center md:text-left uppercase py-1 text-oscuro drop-shadow-none">
-                            Cosa faremo prossimamente? 
+                            {t("toEvents.title")}
                         </h2>
                         <p className="textDetail text-center md:text-left pb-4 text-oscuro drop-shadow-none"> {/* */}
-                            Guarda tutti gli eventi, retreat e masterclass in programma, questa sezione è in costante aggiornamento.
+                            {t("toEvents.text")}
                         </p>
                         <div className={`${isMobile ? "flex justify-center" : ""}`}>
-                            <a href="/retreat-e-workshop" target="_self" >
+                            <a href={localizePath("/retreat-e-workshop")} target="_self" >
                                 <button className="btn-primary textButton max-w-fit">
-                                    SCOPRI
+                                    {t("actions.discover")}
                                 </button>
                             </a>
                         </div>
@@ -58,7 +62,7 @@ function ToRetreateWorkshop(){
                         >
                         <img
                             src={ToRetreateWorkshopImage}
-                            alt="Tre membri di UMĀ abbracciati ammirano la Red Valley in Cappadocia"
+                            alt={t("toEvents.imageAlt")}
                             className="w-full h-auto object-cover"
                         />
                         </div>

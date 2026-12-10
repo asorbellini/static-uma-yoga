@@ -1,0 +1,31 @@
+{
+  "whatIsTitle": "WHAT IS ANUBHŪTI?",
+  "whatIsText": "Anubhūti is NOT a method: it is a complex mechanism of practices that honour the nature of the human being as a living experience, as a process of constant evolution, as a universe within infinite universes in motion. We are a body that lives, breathes and acts… and our body is our time, our space, and above all a container of memories that go beyond the mental memory we are used to. Anubhūti, a word of Sanskrit origin, has evolved over time: from its original meaning of “experience of mystical union” or “experience that shapes”, it fragmented in Indian languages into concepts such as “emotion”, “sensation” and “perception”. Through this path, we work on each of these modern concepts with the ultimate goal of returning to the deeper meaning of the term: creating an experience that shapes, that transforms.",
+  "whyTitle": "Why choose Anubhūti:",
+  "whyText": "Anubhūti is a practice that invites you to return to yourself through the body, free movement, a playful approach and deep listening. It is not about imitating external forms, but about exploring your own sensory universe in an authentic, guided way, reconnecting with your emotions, with others and with everything around us. It is a journey that starts from the body and expands, turning every gesture into awareness and every experience into an opportunity for presence. Anubhūti opens a space in which to rediscover your inner truth, through a language made of sensations, connections and expressive freedom.",
+  "pillars": [
+    {
+      "title": "Metaphors and poetry",
+      "text": "Anubhūti speaks to the heart before the mind. It uses metaphor and poetry as tools of opening, not to explain but to evoke. Poetic language is not ornament, but a means of reaching deeper levels of perception, where meaning reveals itself through images, sensations and intuitions. Metaphors become bridges between the visible and the invisible, between what is felt but cannot be put into words, and what is waiting to be recognised. In this symbolic space, practitioners do not follow rigid concepts, but let themselves be guided by living suggestions that speak directly to the soul, awakening forgotten memories, emotions and truths",
+      "closing": ""
+    },
+    {
+      "title": "Connection as a living practice",
+      "text": "Anubhūti offers activities that lead towards a deep reconnection: with ourselves, with others, with the present moment and with everything that lives around us. Through shared movement, mutual listening, a mindful gaze and sensory openness, a space is created in which separation dissolves and a sense of belonging is rediscovered. Every experience becomes an invitation to perceive the interdependence between bodies, emotions, breaths and surroundings. The practice fosters an active, grounded and sensitive presence that turns every gesture into relationship, every encounter into possibility, every moment into a bridge between inner and outer.",
+      "closing": ""
+    },
+    {
+      "title": "Play as a gateway to authenticity",
+      "text": "Anubhūti integrates a playful approach as a key to openness, freedom and truth. Play, in this context, is not escapism, but a living space of deep exploration. Through spontaneous movement, irony, improvisation and light contact with others, a mindful lightness is awakened that frees us from control and gives access to authentic parts of ourselves. Anubhūti works in depth, even when it seems simple. Even behind exercises that appear almost childlike – a gesture, a sound, a glance – the subtle portrait of our habits is revealed: mental postures, emotional automatisms, learned defences.",
+      "closing": "That is where transformation begins."
+    }
+  ],
+  "proposals": {
+    "title": "Offerings",
+    "bookType": "BOOK: {{type}}",
+    "getItOn": "You can get it on:",
+    "getItOnVia": "Get it on {{via}}",
+    "listenOn": "You can listen to it on:",
+    "listenOnVia": "Listen on {{via}}"
+  }
+}

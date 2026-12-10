@@ -1,0 +1,33 @@
+{
+  "heroTitle": "RETREAT & WORKSHOP",
+  "intro": [
+    "Uniamo l’arte del movimento alla profondità della ricerca interiore: attraverso il corpo liberiamo emozioni, attraverso la presenza superiamo i limiti.",
+    "Ai ritiri UMĀ celebriamo sia l’unità che l’individualità. La nostra casa è lo spazio che creiamo insieme a chi partecipa: ci muoviamo, respiriamo ed espandiamo insieme, onorando ciò che ci unisce e ciò che ci rende meravigliosamente unici.",
+    "Un solo ritmo. Tante voci. Un solo sentiero. Tanti viaggi"
+  ],
+  "upcoming": "PROSSIMI EVENTI",
+  "past": "EVENTI PASSATI",
+  "card": {
+    "dateLabel": "DATA:",
+    "placeLabel": "LUOGO:",
+    "discover": "Scopri",
+    "discoverAbout": "Scopri di più su {{title}}"
+  },
+  "types": {
+    "retreat": "Retreat",
+    "workshop": "Workshop"
+  },
+  "detail": {
+    "notFound": "Evento non trovato",
+    "pastEvent": "Questo evento è passato.",
+    "dateRange": "Dal {{start}} - {{end}}",
+    "details": "Dettagli",
+    "dayLabel": "Giorno:",
+    "daySchedule": "{{date}}, dalle {{start}} alle {{end}}",
+    "startLabel": "Inizio:",
+    "endLabel": "Fine:",
+    "placeLabel": "Luogo:",
+    "categoryLabel": "Categoria:",
+    "organizers": "ORGANIZZATORI"
+  }
+}

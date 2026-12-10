@@ -1,10 +1,15 @@
+import { useTranslation } from "react-i18next"
 import HeroReW from "../components/HeroReW"
 import NewsLetter from "../components/NewsLetter.jsx"
-import retreats from "../data/retreats.json"
+import { useRetreats } from "../hooks/useRetreats.js"
 import { getTextDate } from "../constants/index.js"
 import { BothFeets, Spiral } from "../components/Icons.jsx";
+import { useLocalizedPath, useDateLocale } from "../hooks/useLanguage.js";
 
 function ImageCardGlass({event}) {
+    const { t } = useTranslation("events")
+    const localizePath = useLocalizedPath()
+    const dateLocale = useDateLocale()
   return (
     <div className="w-full h-full flex flex-col">
         {/* Mobile: imagen arriba, card debajo */}
@@ -26,19 +31,19 @@ function ImageCardGlass({event}) {
                 <div className="bg-verdeBosque bg-opacity-80 backdrop-blur-xl rounded-b-2xl p-4 h-fit flex flex-col justify-between">
                     <div className="flex flex-col gap-1 justify-center">
                         <h2 className="title uppercase text-base leading-tight font-semibold text-white">{event?.title}</h2>
-                        <p className="subtitle text-xs w-full text-left leading-normal before:content-['DATA:'] before:font-bold before:mr-2 text-white">
+                        <p className="subtitle text-xs w-full text-left leading-normal text-white"><span className="font-bold mr-2">{t("card.dateLabel")}</span>
                             {event?.dateStart === event?.dateEnd
-                                ? getTextDate(event?.dateStart)
-                                : ` ${getTextDate(event?.dateStart)} - ${getTextDate(event.dateEnd)}`}
+                                ? getTextDate(event?.dateStart, dateLocale)
+                                : ` ${getTextDate(event?.dateStart, dateLocale)} - ${getTextDate(event.dateEnd, dateLocale)}`}
                         </p>
-                        <p className="subtitle text-xs w-full text-left leading-normal before:content-['LUOGO:'] before:font-bold before:mr-2 text-white">
+                        <p className="subtitle text-xs w-full text-left leading-normal text-white"><span className="font-bold mr-2">{t("card.placeLabel")}</span>
                             {event?.location?.place}, {event?.location?.city}, {event.location?.region}, {event.location?.country}
                         </p>
                         <p className="textDetail italic text-xs leading-relaxed line-clamp-3 flex-1 text-white">{event.subtitle}</p>
                         <div className="flex items-center justify-center">
-                            <a href={`/${event.type}/${event.slug}`} alt={`To ${event.slug}`}>
+                            <a href={localizePath(`/${event.type}/${event.slug}`)} alt={`To ${event.slug}`}>
                                 <button className="btn-scopri textButton uppercase text-xs w-full sm:w-auto">
-                                    Scopri
+                                    {t("card.discover")}
                                 </button>
                             </a>
                         </div>
@@ -64,21 +69,21 @@ function ImageCardGlass({event}) {
             <div className="w-full bg-verdeOliva bg-opacity-80 backdrop-blur-xl rounded-b-2xl p-4 flex flex-col justify-between">
                 <div className="flex flex-col gap-2 flex-1">
                     <h2 className="title uppercase text-base leading-tight font-semibold text-white">{event?.title}</h2>
-                    <p className="subtitle text-xs w-full text-left leading-normal before:content-['DATA:'] before:font-bold before:mr-2 text-white">
+                    <p className="subtitle text-xs w-full text-left leading-normal text-white"><span className="font-bold mr-2">{t("card.dateLabel")}</span>
                         {event?.dateStart === event?.dateEnd
-                        ? getTextDate(event?.dateStart)
-                        : ` ${getTextDate(event?.dateStart)} - ${getTextDate(event.dateEnd)}`}
+                        ? getTextDate(event?.dateStart, dateLocale)
+                        : ` ${getTextDate(event?.dateStart, dateLocale)} - ${getTextDate(event.dateEnd, dateLocale)}`}
                     </p>
-                    <p className="subtitle text-xs w-full text-left leading-normal before:content-['LUOGO:'] before:font-bold before:mr-2 text-white">
+                    <p className="subtitle text-xs w-full text-left leading-normal text-white"><span className="font-bold mr-2">{t("card.placeLabel")}</span>
                         {event?.location?.place}, {event?.location?.city}, {event.location?.region}, {event.location?.country}
                     </p>
                     <p className="textDetail italic text-xs leading-relaxed line-clamp-4 flex-1 text-white">{event.smallDescription}</p>
                 </div>
                 <a 
-                    href={`/${event.type}/${event.slug}`} alt={`To ${event.slug}`}
-                    aria-label={`Scopri di più su ${event?.title}`}
+                    href={localizePath(`/${event.type}/${event.slug}`)} alt={`To ${event.slug}`}
+                    aria-label={t("card.discoverAbout", { title: event?.title })}
                     className="btn-scopri textButton uppercase text-xs mt-2">
-                        Scopri
+                        {t("card.discover")}
                 </a>
             </div>
         </div>
@@ -97,19 +102,19 @@ function ImageCardGlass({event}) {
                 <div className="bg-verdeOliva bg-opacity-80 backdrop-blur-xl rounded-2xl p-6 lg:border shadow-2xl  max-w-2xl w-full mx-4">
                     <div className="flex flex-col gap-2 justify-start items-center text-start">
                         <h2 className="title uppercase text-lg leading-tight font-semibold text-white text-center">{event?.title}</h2>
-                        <p className="subtitle w-full text-left leading-normal before:content-['DATA:'] before:font-bold before:mr-2 text-white text-base ">
+                        <p className="subtitle w-full text-left leading-normal text-white text-base "><span className="font-bold mr-2">{t("card.dateLabel")}</span>
                             {event?.dateStart === event?.dateEnd
-                            ? getTextDate(event?.dateStart)
-                            : `${getTextDate(event?.dateStart)} - ${getTextDate(event.dateEnd)}`}
+                            ? getTextDate(event?.dateStart, dateLocale)
+                            : `${getTextDate(event?.dateStart, dateLocale)} - ${getTextDate(event.dateEnd, dateLocale)}`}
                         </p>
-                        <p className="subtitle w-full text-left leading-normal before:content-['LUOGO:'] before:font-bold before:mr-2 text-white text-base ">
+                        <p className="subtitle w-full text-left leading-normal text-white text-base "><span className="font-bold mr-2">{t("card.placeLabel")}</span>
                             {event?.location?.place}, {event?.location?.city}, {event.location?.region}, {event.location?.country}
                         </p>
                         <p className="textDetail italic text-base leading-relaxed line-clamp-5 text-white">{event.smallDescription}</p>
                         <div className="justify-center">
-                            <a href={`/${event.type}/${event.slug}`} alt={`To ${event.slug}`}>
+                            <a href={localizePath(`/${event.type}/${event.slug}`)} alt={`To ${event.slug}`}>
                                 <button className="btn-scopri textButton uppercase text-base">
-                                    Scopri
+                                    {t("card.discover")}
                                 </button>
                             </a>
                         </div>
@@ -123,6 +128,8 @@ function ImageCardGlass({event}) {
 
 
 function RetreateWorkshop() {
+    const { t } = useTranslation("events")
+    const retreats = useRetreats()
     const orderedEvents = [...retreats].sort((a,b) => new Date(b.dateStart)- new Date(a.dateStart))
     const currentDate = new Date();
     const upcomingEvents = orderedEvents.filter(
@@ -139,15 +146,13 @@ function RetreateWorkshop() {
                 <div className="px-2 md:px-12">
                     <div className="flex flex-col justify-center items-center space-y-2 max-w-7xl py-4 relative">
                             <span className="absolute -top-0 left-0 h-0.5 bg-terracota/50 w-full" />
-                            <h3 className="subtitle text-lg lg:text-xl text-center italic">Uniamo l’arte del movimento alla profondità della ricerca interiore: attraverso il corpo liberiamo emozioni, attraverso la presenza superiamo i limiti.
-                            </h3>
-                            <h3 className="subtitle text-lg lg:text-xl text-center italic">Ai ritiri UMĀ celebriamo sia l’unità che l’individualità. La nostra casa è lo spazio  che creiamo insieme a chi partecipa: ci muoviamo, respiriamo ed espandiamo insieme, onorando ciò che ci unisce e ciò che ci rende meravigliosamente unici.</h3>
-                            <h3 className="subtitle text-lg lg:text-xl text-center italic">Un solo ritmo. Tante voci. Un solo sentiero. Tanti viaggi
-                            </h3>
+                            {t("intro", { returnObjects: true }).map((paragraph, index) => (
+                                <h3 key={index} className="subtitle text-lg lg:text-xl text-center italic">{paragraph}</h3>
+                            ))}
                             <span className="absolute bottom-0 left-0 h-0.5 bg-terracota/50 w-full" />
                     </div>
                     <div className="w-full relative">
-                            <h3 className="textTitleSection p-2 md:p-4">PROSSIMI EVENTI</h3>
+                            <h3 className="textTitleSection p-2 md:p-4">{t("upcoming")}</h3>
                         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-7xl mx-auto">
                             {upcomingEvents.map(event => (
                                 <div key={event.slug} className="w-full">
@@ -166,7 +171,7 @@ function RetreateWorkshop() {
             </section>
             <section id="eventi-passati" className="w-full px-4 bg-claro pb-8">
                 <div className="px-2 md:px-16 relative">
-                    <h3  className="textTitleSection py-4">EVENTI PASSATI</h3>
+                    <h3  className="textTitleSection py-4">{t("past")}</h3>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-7xl mx-auto">
                         {pastEvents.map(event => (
                             <div key={event.slug} className="w-full">

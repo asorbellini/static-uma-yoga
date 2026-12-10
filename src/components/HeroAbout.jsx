@@ -1,4 +1,5 @@
 import React, { useState, useEffect, Suspense } from "react";
+import { useTranslation } from "react-i18next";
 import { Wave } from "./Icons.jsx";
 import { ComponentLoading } from "./LoadingFootPrints.jsx";
 
@@ -6,6 +7,7 @@ const VideoNoi = React.lazy(() => import("./VideoNoi.jsx"));
 const VideoNoiMobile = React.lazy(() => import("./VideoNoiMobile.jsx"));
 
 function HeroAbout() {
+  const { t } = useTranslation(["about", "common"]);
   // Lazy init so phones never mount (and download) the desktop video first
   const [mobile, setMobile] = useState(() => typeof window !== 'undefined' && window.innerWidth < 768)
   const [tablet, setTablet] = useState(() => typeof window !== 'undefined' && window.innerWidth >= 768 && window.innerWidth < 1024)
@@ -28,7 +30,7 @@ function HeroAbout() {
       <div className="absolute top-0 left-0 w-full h-full bg-black/30 z-10"/> 
       <div className="flex items-center justify-center z-20 pt-16 md:pt-20">
         <h1 className="textTitleSection uppercase text-center text-white">
-          CHI SIAMO
+          {t("heroTitle")}
         </h1>
       </div>
       <div className="flex-1 flex items-center justify-center px-2 md:px-12 w-full z-20">
@@ -49,11 +51,11 @@ function HeroAbout() {
       <div className="hidden md:flex flex-col items-center justify-center z-30 w-full pb-10 md:pb-12 lg:pb-18">
           <a 
             href="#about-uma"
-            aria-label="Vai alla sezione successiva"
+            aria-label={t("common:a11y.nextSection")}
             className="btn-scopri z-40 group group-hover:*"
           >
             <button className="textButton">
-              SCOPRI
+              {t("common:actions.discover")}
             </button>
           </a>
       </div>

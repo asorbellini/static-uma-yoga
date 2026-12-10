@@ -7,6 +7,9 @@ import { PageLoading } from "./components/LoadingFootPrints.jsx"
 import Footer from "./components/Footer.jsx"
 import { HelmetProvider } from "react-helmet-async";
 import SEO from "./components/SEO.jsx";
+import LanguageSync from "./components/LanguageSync.jsx";
+import { ROUTE_PATHS } from "./routes/paths.js";
+import { PREFIXED_LANGUAGES } from "./i18n/languages.js";
 
 const Home = lazy(() => import("./pages/Home.jsx"));
 const About = lazy(() => import("./pages/About.jsx"));
@@ -19,31 +22,48 @@ const ContactUs = lazy(() => import("./pages/ContactUs.jsx"));
 const Press = lazy(() => import("./pages/Press.jsx"));
 const FormazioniNavakaranaVinyasa = lazy(() => import("./pages/Formazioni.jsx"));
 const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy.jsx"));
-const TermsOfService = lazy(() => import("./pages/TermsOfService.jsx"));
+const TermsOfService = lazy(() => import("./pages/TermsOfService.jsx"))
 const NotFound = lazy(() => import("./pages/NotFound.jsx"))
+
+// Defined once, mounted for every language: unprefixed (Italian), /en and /es.
+// The static "en"/"es" segments outrank the dynamic "/:type/:slug" route, so
+// "/en/chi-siamo" renders About and "/en/retreat/<slug>" renders the event detail.
+const PAGE_ROUTES = [
+  { path: ROUTE_PATHS.about, element: <About /> },
+  { path: ROUTE_PATHS.memberDetail, element: <MemberDetail /> },
+  { path: ROUTE_PATHS.navakaranaVinyasa, element: <NavakaranaVinyasa /> },
+  { path: ROUTE_PATHS.anubhuti, element: <Anubhuti /> },
+  { path: ROUTE_PATHS.retreatsAndWorkshops, element: <RetreateWorkshop /> },
+  { path: ROUTE_PATHS.eventDetail, element: <ReW /> },
+  { path: ROUTE_PATHS.contact, element: <ContactUs /> },
+  { path: ROUTE_PATHS.press, element: <Press /> },
+  { path: ROUTE_PATHS.trainings, element: <FormazioniNavakaranaVinyasa /> },
+  { path: ROUTE_PATHS.privacyPolicy, element: <PrivacyPolicy /> },
+  { path: ROUTE_PATHS.termsOfService, element: <TermsOfService /> },
+  { path: "*", element: <NotFound /> },
+];
+
+const renderPageRoutes = () => [
+  <Route key="home" index element={<Home />} />,
+  ...PAGE_ROUTES.map(({ path, element }) => (
+    <Route key={path} path={path.replace(/^\//, "")} element={element} />
+  )),
+];
 
 function App() {
   return (
     <HelmetProvider>
       <Router>
+        <LanguageSync />
         <SEO />
         <ScrollToTopOnRouteChange />
         <Header />
         <Suspense fallback={<PageLoading />}>
           <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/chi-siamo" element={<About />}/>
-            <Route path="/chi-siamo/:memberName" element={<MemberDetail />}/>
-            <Route path="/navakarana-vinyasa" element={<NavakaranaVinyasa />} />
-            <Route path="/anubhuti" element={<Anubhuti />} />
-            <Route path="/retreat-e-workshop" element={<RetreateWorkshop />} />
-            <Route path="/:type/:slug" element={<ReW />} />
-            <Route path="/contatti" element={<ContactUs />} />  
-            <Route path="/press-e-media" element={<Press />} /> 
-            <Route path="/formazioni-navakarana-vinyasa" element={<FormazioniNavakaranaVinyasa />} /> 
-            <Route path="/privacy-policy" element={<PrivacyPolicy />} /> 
-            <Route path="/terms-of-service" element={<TermsOfService />} /> 
-            <Route path="/*" element={<NotFound />} />
+            <Route path="/">{renderPageRoutes()}</Route>
+            {PREFIXED_LANGUAGES.map((lang) => (
+              <Route key={lang} path={lang}>{renderPageRoutes()}</Route>
+            ))}
           </Routes>
         </Suspense>
         <Footer />
