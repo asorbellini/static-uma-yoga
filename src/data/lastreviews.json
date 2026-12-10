@@ -1,93 +1,128 @@
 [
     {
-        "author":"Letizia",
-        "comments":"Ciao, Alba volevo ringraziarvi tantissimo tutti e tre per l’esperienza meravigliosa. Mi sono sentita accolta e guidata con gentilezza nella pratica, anche se non avevo mai praticato Navakarana prima. Traspare dal vostro insegnamento tutto l’amore e la passione, mi sono sentita nella condizione di raggiungere il massimo delle mie  potenzialità, perché mi avete guidata dandomi fiducia.",
-        "rating":5,
-        "date":"2025-11-09", 
-        "experience":"Tapas Intensive Retreat"
+        "author": "Massimo",
+        "comments": "Se dovessi definire Tapas con una sola parola, sceglierei presenza. Quello che era iniziato come un ritiro intensivo di yoga si è rivelato presto un’esperienza umana straordinaria. La śālā è diventata un luogo sospeso, in cui tutti abbiamo dato il meglio di noi, nella pratica come nei momenti più leggeri.\n\nCi sono stati abbracci, commozione e un gruppo che si è unito fin dal primo giorno. Sul tappetino ho messo alla prova i miei limiti e, fuori dalla pratica, ho conosciuto persone meravigliose. Ci siamo raccontati tante storie personali, che hanno reso anche la fatica più sopportabile. E poi le colazioni, i pranzi e le cene, quando eravamo tutti a tavola insieme e la distinzione tra insegnanti e allievi spariva.\n\nGrazie di cuore a Diletta, Alba e Tiziano per averci permesso di dedicarci per qualche giorno alla pratica e di entrare in relazione senza fretta. È un’esperienza che porto nel cuore e che rifarei domani.",
+        "rating": 5,
+        "date": "2026-10-28",
+        "experience": "Tapas Intensive Retreat"
     },
     {
-        "author":"Marianna",
-        "comments":"Un viaggio pazzesco nell'anima propria e dell'altro, in pochi giorni si sono create connessioni intense e legami indissolubili... Diletta, Alba e Tiziano... dirvi solo grazie è riduttivo con i vostri ritiri create portali verso mondi sconfinati.",
-        "rating":5,
-        "date":"2025-11-09", 
-        "experience":"Tapas Intensive Retreat"
+        "author": "Deni",
+        "comments": "Mi ha colpito la cura con cui Alba, Diletta e Tiziano hanno organizzato il ritiro. Durante le pratiche riuscivano a seguire ognuno di noi, anche se avevamo esperienze diverse, e per tutto il viaggio mi sono sentita in buone mani.\n\nLa cosa più bella è stata la naturalezza con cui si è formato il gruppo. Alla prima cena ci stavamo ancora presentando. All’ultima mi sembrava di essere in viaggio con persone che conoscevo da tempo.",
+        "rating": 5,
+        "date": "2026-06-04",
+        "experience": "Cappadocia Yoga Retreat"
     },
     {
-        "author":"Gabriele",
-        "comments":"Una bellissima esperienza che consiglio a tutti! Mi sono divertito molto, ho praticato e imparato tanto. Il tutto in un gruppo stupendo e pieno di armonia. E voi insegnanti siete speciali.",
-        "rating":5,
-        "date":"2025-11-09", 
-        "experience":"Tapas Intensive Retreat"
+        "author": "Cinzia",
+        "comments": "Il viaggio yoga in Cappadocia mi ha aiutata a guardare con occhi nuovi me stessa, la mia vita e le relazioni più importanti per me. Da quando sono rientrata in Italia è iniziato un periodo di grande cambiamento, impegnativo ma necessario. Sono davvero grata di avervi incontrato. Mi stupisce ancora pensare a quanto quell’incontro sia arrivato proprio al momento giusto per me.",
+        "rating": 5,
+        "date": "2026-06-04",
+        "experience": "Cappadocia Yoga Retreat"
     },
     {
-        "author":"Laura",
-        "comments":"Grazie al ricordo di questa avventura inaspettatamente meravigliosa, che mi ha dato l’opportunità di visitare e ammirare questa terra sorprendentemente gentile e fantastica, sia dall’alto che attraverso sentieri naturali, ricchi di tesori millenari nascosti, in compagnia di amici nuovi e ritrovati, ma soprattutto in compagnia Diletta, Alba e Tiziano, 3 splendidi ‘esseri umani’, sempre capaci di realizzare esperienze emotive straordinarie! Grazie mille e buon proseguimento, miei cari amici pellegrini!",
-        "rating":5,
-        "date":"2025-06-03", 
-        "experience":"Cappadocia Yoga Retreat"
+        "author": "Marianna",
+        "comments": "Ho fatto altri ritiri e devo dire che ho sempre incontrato tanta bella gente. Ma l’amore e il rispetto che si respiravano in questo ritiro… faccio ancora fatica a trovare le parole per dirvi quanto siete meravigliosi e quanto sono grata di aver detto «Sì, vado». Sono tornata ricca come non avrei mai creduto.",
+        "rating": 5,
+        "date": "2025-11-12",
+        "experience": "Tapas Intensive Retreat"
     },
     {
-        "author":"Veronica",
-        "comments":"Comincio questa giornata con una energia che solo chi ha respirato questa magnifica esperienza, puó condividere. Avete tutti lasciato una impronta e GRAZIE per quello che avete donato.",
-        "rating":5,
-        "date":"2025-06-03", 
-        "experience":"Cappadocia Yoga Retreat"
+        "author": "Letizia",
+        "comments": "Ciao, Alba volevo ringraziarvi tantissimo tutti e tre per l’esperienza meravigliosa. Mi sono sentita accolta e guidata con gentilezza nella pratica, anche se non avevo mai praticato Navakarana prima. Traspare dal vostro insegnamento tutto l’amore e la passione, mi sono sentita nella condizione di raggiungere il massimo delle mie  potenzialità, perché mi avete guidata dandomi fiducia.",
+        "rating": 5,
+        "date": "2025-11-09",
+        "experience": "Tapas Intensive Retreat"
     },
     {
-        "author":"Renata",
-        "comments":"Vorrei fare un ringraziamento profondo per aver vissuto così come è stato questi giorni insieme, sono grata dell’energia ricevuta e del micro mondo che si è creato naturalmente in così poco tempo. Mi sento tanto e sinceramente grata.",
-        "rating":5,
-        "date":"2024-06-03", 
-        "experience":"Indomito Retreat, Umbria"
+        "author": "Marianna",
+        "comments": "Un viaggio pazzesco nell'anima propria e dell'altro, in pochi giorni si sono create connessioni intense e legami indissolubili... Diletta, Alba e Tiziano... dirvi solo grazie è riduttivo con i vostri ritiri create portali verso mondi sconfinati.",
+        "rating": 5,
+        "date": "2025-11-09",
+        "experience": "Tapas Intensive Retreat"
     },
     {
-        "author":"Maddalena",
-        "comments":"Vi ringrazio tantissimo anche io per questa bellissima esperienza, è stato davvero molto bello conoscere nuove persone e condividere momenti intensi… grazie a tutti!",
-        "rating":5,
-        "date":"2024-06-03", 
-        "experience":"Indomito Retreat, Umbria"
+        "author": "Gabriele",
+        "comments": "Una bellissima esperienza che consiglio a tutti! Mi sono divertito molto, ho praticato e imparato tanto. Il tutto in un gruppo stupendo e pieno di armonia. E voi insegnanti siete speciali.",
+        "rating": 5,
+        "date": "2025-11-09",
+        "experience": "Tapas Intensive Retreat"
     },
     {
-        "author":"Carlotta",
-        "comments":"Solo ora riesco a scrivervi, vi ringrazio tutti, uno ad uno, per questa esperienza. Ognuno di voi mi ha lasciato un pezzettino unico e inimitabile, sono davvero felice e spero di portarmi questa serenità dentro in ogni momento. Grazie grazie grazie!!",
-        "rating":5,
-        "date":"2024-06-03", 
-        "experience":"Indomito Retreat, Umbria"
+        "author": "Patrizia",
+        "comments": "Sono tornata a Torino felice. Grazie di cuore a tutti per aver reso questa esperienza così bella, e grazie a Didi, Alba e Tiziano per aver condiviso con noi un posto così speciale e aver organizzato quattro giorni pazzeschi. Davvero, è stato tutto bellissimo!",
+        "rating": 5,
+        "date": "2025-06-05",
+        "experience": "Cappadocia Yoga Retreat"
     },
     {
-        "author":"Elena",
-        "comments":"Arrivata anch'io una mezz'oretta fa! Adesso sono a letto col cuore pieno di emozioni e di gratitudine! So di essere stata al ritiro giusto con le giuste persone e al momento giusto.",
-        "rating":5,
-        "date":"2024-06-03", 
-        "experience":"Indomito Retreat, Umbria"
+        "author": "Laura",
+        "comments": "Grazie al ricordo di questa avventura inaspettatamente meravigliosa, che mi ha dato l’opportunità di visitare e ammirare questa terra sorprendentemente gentile e fantastica, sia dall’alto che attraverso sentieri naturali, ricchi di tesori millenari nascosti, in compagnia di amici nuovi e ritrovati, ma soprattutto in compagnia Diletta, Alba e Tiziano, 3 splendidi ‘esseri umani’, sempre capaci di realizzare esperienze emotive straordinarie! Grazie mille e buon proseguimento, miei cari amici pellegrini!",
+        "rating": 5,
+        "date": "2025-06-03",
+        "experience": "Cappadocia Yoga Retreat"
     },
     {
-        "author":"Benedetta",
-        "comments":"Vi ho già ringraziato vero? Spero che tutti voi abbiate nel cuore, come me ora, questa splendida sensazione di serenità e di pienezza, un regalo lasciati dai nostri giorni insieme! Buona vita a tutti, sperando che le nostre strade siano destinate a incontrarsi nuovamente!!",
-        "rating":5,
-        "date":"2024-06-03", 
-        "experience":"Indomito Retreat, Umbria"
+        "author": "Veronica",
+        "comments": "Comincio questa giornata con una energia che solo chi ha respirato questa magnifica esperienza, puó condividere. Avete tutti lasciato una impronta e GRAZIE per quello che avete donato.",
+        "rating": 5,
+        "date": "2025-06-03",
+        "experience": "Cappadocia Yoga Retreat"
     },
     {
-        "author":"Jasmine",
-        "comments":"Grazie a Diletta, Tiziano, Alba. La vostra energia e l’amore con cui ci avete accolti è stata incredibile! Grazie a tutti voi indomiti che siete stati un gruppo stupendo e che il fuoco dei vostri cuori indomabili arda sempre forte! ",
-        "rating":5,
-        "date":"2024-06-03", 
-        "experience":"Indomito Retreat, Umbria"
+        "author": "Renata",
+        "comments": "Vorrei fare un ringraziamento profondo per aver vissuto così come è stato questi giorni insieme, sono grata dell’energia ricevuta e del micro mondo che si è creato naturalmente in così poco tempo. Mi sento tanto e sinceramente grata.",
+        "rating": 5,
+        "date": "2024-06-03",
+        "experience": "Indomito Retreat, Umbria"
     },
     {
-        "author":"Andrea",
-        "comments":"Non era solo un ritiro, era un incontro con parti di me che avevo dimenticato. Grazie per aver creato un luogo così sincero e potente, dove ogni cosa trova il suo posto. Non è scontato, nemmeno in un ritiro di yoga.",
-        "rating":5,
-        "date":"2024-06-03", 
-        "experience":"Indomito Retreat, Umbria"
+        "author": "Maddalena",
+        "comments": "Vi ringrazio tantissimo anche io per questa bellissima esperienza, è stato davvero molto bello conoscere nuove persone e condividere momenti intensi… grazie a tutti!",
+        "rating": 5,
+        "date": "2024-06-03",
+        "experience": "Indomito Retreat, Umbria"
     },
     {
-        "author":"Arianna",
-        "comments":"Torno con il cuore colmo e la mente quieta. Ho trovato fratellanza, presenza e tanta umanità. Grazie a voi insegnanti e a ognuno del gruppo per aver reso questo viaggio così speciale!",
-        "rating":5,
-        "date":"2023-05-23", 
-        "experience":"Spirito Guerriero retreat, Toscana"
+        "author": "Carlotta",
+        "comments": "Solo ora riesco a scrivervi, vi ringrazio tutti, uno ad uno, per questa esperienza. Ognuno di voi mi ha lasciato un pezzettino unico e inimitabile, sono davvero felice e spero di portarmi questa serenità dentro in ogni momento. Grazie grazie grazie!!",
+        "rating": 5,
+        "date": "2024-06-03",
+        "experience": "Indomito Retreat, Umbria"
+    },
+    {
+        "author": "Elena",
+        "comments": "Arrivata anch'io una mezz'oretta fa! Adesso sono a letto col cuore pieno di emozioni e di gratitudine! So di essere stata al ritiro giusto con le giuste persone e al momento giusto.",
+        "rating": 5,
+        "date": "2024-06-03",
+        "experience": "Indomito Retreat, Umbria"
+    },
+    {
+        "author": "Benedetta",
+        "comments": "Vi ho già ringraziato vero? Spero che tutti voi abbiate nel cuore, come me ora, questa splendida sensazione di serenità e di pienezza, un regalo lasciati dai nostri giorni insieme! Buona vita a tutti, sperando che le nostre strade siano destinate a incontrarsi nuovamente!!",
+        "rating": 5,
+        "date": "2024-06-03",
+        "experience": "Indomito Retreat, Umbria"
+    },
+    {
+        "author": "Jasmine",
+        "comments": "Grazie a Diletta, Tiziano, Alba. La vostra energia e l’amore con cui ci avete accolti è stata incredibile! Grazie a tutti voi indomiti che siete stati un gruppo stupendo e che il fuoco dei vostri cuori indomabili arda sempre forte! ",
+        "rating": 5,
+        "date": "2024-06-03",
+        "experience": "Indomito Retreat, Umbria"
+    },
+    {
+        "author": "Andrea",
+        "comments": "Non era solo un ritiro, era un incontro con parti di me che avevo dimenticato. Grazie per aver creato un luogo così sincero e potente, dove ogni cosa trova il suo posto. Non è scontato, nemmeno in un ritiro di yoga.",
+        "rating": 5,
+        "date": "2024-06-03",
+        "experience": "Indomito Retreat, Umbria"
+    },
+    {
+        "author": "Arianna",
+        "comments": "Torno con il cuore colmo e la mente quieta. Ho trovato fratellanza, presenza e tanta umanità. Grazie a voi insegnanti e a ognuno del gruppo per aver reso questo viaggio così speciale!",
+        "rating": 5,
+        "date": "2023-05-23",
+        "experience": "Spirito Guerriero retreat, Toscana"
     }
 ]

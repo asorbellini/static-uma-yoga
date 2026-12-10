@@ -205,7 +205,7 @@ function ReviewsCarrousel({ reviews }) {
                     {/* Review text */}
                     <div className="mb-2">
                       <p
-                        className={`text-sm sm:text-base lg:text-lg italic text-oscuro text-start font-normal ${
+                        className={`text-sm sm:text-base lg:text-lg italic text-oscuro text-start font-normal whitespace-pre-line ${
                           !isExpanded && shouldTruncate ? "line-clamp-4" : ""
                         }`}
                       >
