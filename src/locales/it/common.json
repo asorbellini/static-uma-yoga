@@ -31,6 +31,12 @@
   "languageSelector": {
     "label": "Seleziona la lingua"
   },
+  "languageSuggestion": {
+    "label": "Suggerimento della lingua",
+    "message": "Questo sito è disponibile anche in italiano.",
+    "switch": "Vedi in italiano",
+    "stay": "Continua in questa lingua"
+  },
   "actions": {
     "discover": "SCOPRI",
     "discoverAllEvents": "SCOPRI TUTTI GLI EVENTI",

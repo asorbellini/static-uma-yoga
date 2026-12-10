@@ -45,3 +45,31 @@ export function localizePath(path, lang = DEFAULT_LANGUAGE) {
 
 /** Equivalent of the given (possibly prefixed) path in another language. */
 export const getAlternatePath = (path, targetLang) => localizePath(stripLanguagePrefix(path), targetLang);
+
+/**
+ * First supported language among the browser's preferred languages
+ * (e.g. ["es-AR", "en"] -> "es"), or null when none is supported.
+ */
+export function detectPreferredLanguage(browserLanguages = []) {
+  for (const tag of browserLanguages) {
+    const primary = String(tag).toLowerCase().split("-")[0];
+    if (isSupportedLanguage(primary)) return primary;
+  }
+  return null;
+}
+
+const BOT_UA_RE = /bot|crawl|spider|slurp|lighthouse|headless|preview/i;
+
+/** True for crawlers and automated browsers, which must never get a language suggestion. */
+export const isAutomatedAgent = (userAgent = "", webdriver = false) => Boolean(webdriver) || BOT_UA_RE.test(userAgent);
+
+/**
+ * Language to suggest to a visitor, or null.
+ * Only suggested on Italian (unprefixed) pages, when the visitor has not chosen
+ * or dismissed a language yet and their browser prefers another supported language.
+ */
+export function getSuggestedLanguage({ currentLanguage, browserLanguages, storedPreference, isAutomated }) {
+  if (isAutomated || storedPreference || currentLanguage !== DEFAULT_LANGUAGE) return null;
+  const preferred = detectPreferredLanguage(browserLanguages);
+  return preferred && preferred !== currentLanguage ? preferred : null;
+}

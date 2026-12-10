@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { LANGUAGE_META, SUPPORTED_LANGUAGES, getAlternatePath } from "../i18n/languages.js";
 import { useCurrentLanguage } from "../hooks/useLanguage.js";
+import { saveLanguagePreference } from "../i18n/languagePreference.js";
 
 /**
  * Text-based language switcher (IT · EN · ES). Each code links to the
@@ -31,7 +32,10 @@ function LanguageSelector({ className = "", onSelect }) {
               lang={lang}
               aria-label={LANGUAGE_META[lang].name}
               aria-current={isCurrent ? "true" : undefined}
-              onClick={onSelect}
+              onClick={(event) => {
+                saveLanguagePreference(lang);
+                onSelect?.(event);
+              }}
               className={`transition-colors duration-300 ${
                 isCurrent ? "font-semibold text-white underline underline-offset-4 decoration-dorado" : "text-white/70 hover:text-white"
               }`}

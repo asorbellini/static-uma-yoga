@@ -8,6 +8,7 @@ import Footer from "./components/Footer.jsx"
 import { HelmetProvider } from "react-helmet-async";
 import SEO from "./components/SEO.jsx";
 import LanguageSync from "./components/LanguageSync.jsx";
+import LanguageSuggestion from "./components/LanguageSuggestion.jsx";
 import { ROUTE_PATHS } from "./routes/paths.js";
 import { PREFIXED_LANGUAGES } from "./i18n/languages.js";
 
@@ -67,6 +68,7 @@ function App() {
           </Routes>
         </Suspense>
         <Footer />
+        <LanguageSuggestion />
       </Router>
     </HelmetProvider>
   )
