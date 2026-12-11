@@ -1,8 +1,10 @@
 import { useState, useEffect, useRef, useCallback } from "react"
+import { useTranslation } from "react-i18next"
 import NewsLetterImage from "../assets/images/NewsLetterImage.png"
 import { useRevealOnScroll } from "../hooks/useRevealHook.jsx"
 
 function NewsLetter(){
+    const { t } = useTranslation()
     const [isVisible, setIsVisible] = useState(false)
     const [isMobile, setIsMobile] = useState(false)
     const sectionRef = useRef(null)
@@ -42,7 +44,7 @@ function NewsLetter(){
                         }`}
                     >
                         <h2 className="secondaryTitle text-oscuro font-light mb-2 text-center md:text-left drop-shadow-none">
-                            RESTA AGGIORNATO CON UMĀ YOGA – ISCRIVITI ALLA NOSTRA NEWSLETTER
+                            {t("newsletter.title")}
                         </h2>
                         <div className={`${isMobile ? "flex justify-center" : ""}`}>
                             <a 
@@ -53,9 +55,9 @@ function NewsLetter(){
                             >
                                 <button 
                                   className="btn-primary"
-                                  aria-label="Iscriviti alla newsletter UMĀ"
+                                  aria-label={t("newsletter.buttonLabel")}
                                 >
-                                    ISCRIVITI ORA
+                                    {t("newsletter.button")}
                                 </button>
                             </a>
                         </div>
@@ -70,7 +72,7 @@ function NewsLetter(){
                         >
                         <img
                             src={NewsLetterImage}
-                            alt="Alba practising Hasta Uttanasana"
+                            alt={t("newsletter.imageAlt")}
                             className="w-full h-full object-cover"
                         />
                         </div>

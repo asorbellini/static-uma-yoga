@@ -1,0 +1,100 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "Chi siamo",
+    "retreats": "Retreat e workshop",
+    "navakarana": "Navakaraṇa vinyāsa",
+    "anubhuti": "Anubhūti",
+    "trainings": "Formazioni",
+    "contact": "Contatti"
+  },
+  "header": {
+    "openMenu": "Apri il menu",
+    "closeMenu": "Chiudi il menu",
+    "mobileMenu": "Menu mobile",
+    "followUsOn": "Seguici su"
+  },
+  "social": {
+    "instagram": "Segui UMĀ su Instagram",
+    "whatsapp": "Segui UMĀ sul suo canale WhatsApp"
+  },
+  "footer": {
+    "usefulLinks": "Link Utili",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Condizioni d’uso",
+    "press": "Press e Media",
+    "contact": "Contatti",
+    "followUs": "Seguici",
+    "rights": "UMĀ Yoga Project - All rights reserved",
+    "siteBy": "Site by"
+  },
+  "languageSelector": {
+    "label": "Seleziona la lingua"
+  },
+  "languageSuggestion": {
+    "label": "Suggerimento della lingua",
+    "message": "Questo sito è disponibile anche in italiano.",
+    "switch": "Vedi in italiano",
+    "stay": "Continua in questa lingua"
+  },
+  "actions": {
+    "discover": "SCOPRI",
+    "discoverAllEvents": "SCOPRI TUTTI GLI EVENTI",
+    "seeEvents": "GUARDA GLI EVENTI",
+    "requestInfo": "RICHIEDI INFORMAZIONI"
+  },
+  "a11y": {
+    "nextSection": "Vai alla sezione successiva",
+    "backToTop": "Torna su"
+  },
+  "loading": {
+    "page": "Caricamento pagina...",
+    "generic": "caricamento..."
+  },
+  "images": {
+    "loadError": "Errore durante il caricamento dell'immagine",
+    "memberPhoto": "Immagine di {{name}}",
+    "logo": "Logo {{name}}"
+  },
+  "gallery": {
+    "previousPhoto": "Fotografia precedente",
+    "nextPhoto": "Fotografia prossima",
+    "photoNumber": "Fotografia {{number}}",
+    "imageFallbackAlt": "Immagine {{number}}",
+    "close": "Chiudere",
+    "previous": "Precedente",
+    "next": "Prossimo"
+  },
+  "reviews": {
+    "readMore": "Leggi di più",
+    "collapse": "Comprimi",
+    "previous": "Recensione precedente",
+    "next": "Recensione successiva",
+    "goTo": "Vai alla recensione {{number}}"
+  },
+  "newsletter": {
+    "title": "RESTA AGGIORNATO CON UMĀ YOGA – ISCRIVITI ALLA NOSTRA NEWSLETTER",
+    "button": "ISCRIVITI ORA",
+    "buttonLabel": "Iscriviti alla newsletter UMĀ",
+    "imageAlt": "Alba pratica Hasta Uttanasana"
+  },
+  "toEvents": {
+    "title": "Cosa faremo prossimamente?",
+    "text": "Guarda tutti gli eventi, retreat e masterclass in programma, questa sezione è in costante aggiornamento.",
+    "imageAlt": "Tre membri di UMĀ abbracciati ammirano la Red Valley in Cappadocia"
+  },
+  "toClasses": {
+    "title": "SCOPRI LE CLASSI DI UMĀ YOGA",
+    "text": "Pratica dove vuoi seguendo i nostri corsi in live streaming o comincia un percorso yoga personalizzato online.",
+    "button": "SCOPRI DI PIÙ",
+    "imageAlt": "Diletta durante la pratica"
+  },
+  "classesHero": {
+    "title": "LE CLASSI DI UMĀ",
+    "imageAlt": "Cosa Facciamo"
+  },
+  "notFound": {
+    "noResults": "Non è stato trovato nessun risultato per <path>{{pathname}}</path>",
+    "redirect": "Verrai reindirizzato alla HOME..."
+  }
+}

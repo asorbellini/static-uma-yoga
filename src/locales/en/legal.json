@@ -1,0 +1,137 @@
+{
+  "lastUpdated": "Last updated:",
+  "privacy": {
+    "title": "PRIVACY AND COOKIE POLICY - UMĀ YOGA PROJECT",
+    "general": {
+      "title": "1. General information",
+      "body": "This <b>Privacy and Cookie Policy</b> (hereinafter, <i>“the Policy”</i>) governs the processing of the personal data of users who visit the website <b>umayogaproject.com</b> (hereinafter, <i>“the Site”</i>), in accordance with <b>Italian Legislative Decree No. 196/2003</b> <i>(“Personal Data Protection Code”)</i> and <b>Regulation (EU) 2016/679</b> <i>(“General Data Protection Regulation” or “GDPR”).</i><br/>This Policy applies exclusively to the UMĀ YOGA PROJECT Site and not to any other websites the user may visit through external links.<br/>The purpose of this document is to inform users about the methods, purposes and timeframes of the processing of their personal data by the data controllers, in compliance with the Italian and European legislation in force.<br/>UMĀ YOGA PROJECT may amend this Policy at any time to bring it into line with new legal or technical provisions. Any changes will be published on this page. <em>Users are advised to consult the updated Policy periodically.</em><br/>If the user is under 16 years of age, the processing of their personal data must be authorised by the holder of parental responsibility or legal guardianship, pursuant to Article 8(1) of the GDPR."
+    },
+    "controllers": {
+      "title": "2. Data controllers",
+      "body": "The <b>joint controllers</b> of the personal data collected through the Site are <b>Alba Muzzarelli, Diletta Muzzarelli and Tiziano Sorbellini</b>, members of the <b>UMĀ YOGA PROJECT</b> team.<br/>For any request relating to the processing of personal data or to exercise the rights provided for by law, users may contact the team at the following email address: <em>info@umayogaproject.com</em>."
+    },
+    "place": {
+      "title": "3. Place of processing",
+      "body": "Data arising from the use of the Site are processed at the operational headquarters of <b>UMĀ YOGA PROJECT</b> or at the premises of the appointed technical providers <em>(e.g. mailing services)</em>.<br/>For data associated with newsletter subscriptions, processing may be carried out by the controllers or by specifically appointed external providers, under contracts that guarantee compliance with the GDPR."
+    },
+    "data": {
+      "title": "4. Personal data processed",
+      "intro": "The following personal data may be collected and processed through the Site:",
+      "items": [
+        "<b>Identification data:</b><i> first and last name.</i>",
+        "<b>Contact data:</b> <i>email address.</i>",
+        "<b>Technical data:</b> <i>IP address, browser type, device used and strictly necessary cookies.</i>"
+      ],
+      "sourcesTitle": "These data are obtained through:",
+      "sources": [
+        "Contact forms.",
+        "Newsletter subscription forms.",
+        "Browsing the website."
+      ]
+    },
+    "purposes": {
+      "title": "5. Purposes and legal basis of processing",
+      "intro": "Personal data are collected and used exclusively for the following purposes:",
+      "items": [
+        "<b>a)</b> To manage and respond to requests sent by users through the contact form.",
+        "<b>b)</b> To manage newsletter subscriptions and send communications about UMĀ YOGA PROJECT activities, retreats and events.",
+        "<b>c)</b> To ensure the security and proper technical functioning of the Site."
+      ],
+      "legalBasisTitle": "Legal basis for processing:",
+      "legalBases": [
+        "The user’s explicit consent <em>(Art. 6(1)(a) GDPR)</em>;",
+        "The controller’s legitimate interest <em>(Art. 6(1)(f) GDPR)</em> in ensuring the functionality and security of the Site."
+      ],
+      "noSharing": "UMĀ YOGA PROJECT does not transfer, sell or share personal data with third parties for marketing or advertising purposes."
+    },
+    "cookies": {
+      "title": "6. Cookies and similar technologies",
+      "intro": "<em>Definition:</em> Cookies are small text files stored on the user’s device in order to improve the browsing experience, remember preferences and collect statistical information.<br/>Types of cookies used by the Site:",
+      "types": [
+        "<b>Technical or essential cookies:</b> necessary for browsing and for the proper functioning of the Site. They do not require the user’s consent.",
+        "<b>Third-party cookies:</b> installed by external services such as <b>Sender.net</b> (form and newsletter management). The use of this provider’s cookies is governed by its own GDPR-compliant privacy policy (<senderLink>Sender.net Privacy Policy</senderLink>)."
+      ],
+      "management": "The Site does not use analytics or statistical tracking cookies.<br/><underline>Consent management:</underline><br/>Users can configure their browser to refuse or delete cookies. However, disabling technical cookies may impair the proper functioning of the Site.<br/>Settings for the main browsers:"
+    },
+    "recipients": {
+      "title": "7. Recipients and international transfers",
+      "body": "Personal data may be processed by external providers appointed by UMĀ YOGA PROJECT, acting as data processors pursuant to <em>Article 28 of the GDPR.</em> In particular: <b>Sender.net</b>, a newsletter management and delivery service. Should such data be stored outside the European Economic Area, the transfer will take place in compliance with the <b>Standard Contractual Clauses</b> approved by the European Commission.<br/>Likewise, the Site includes hyperlinks or direct access buttons to external social networks, such as Instagram and WhatsApp, in order to facilitate communication, interaction or the sharing of content related to UMĀ YOGA PROJECT activities.<br/>Accessing or using these platforms means that the processing of the user’s personal data is governed by the respective privacy and cookie policies of each provider (for example, Meta Platforms, Inc., owner of Instagram and WhatsApp), over which <underline>UMĀ YOGA PROJECT exercises no control and assumes no responsibility.</underline><br/>Users are advised to review the data protection policies of these platforms before interacting with them."
+    },
+    "retention": {
+      "title": "8. Data retention",
+      "body": "<b>Personal data will be retained for the time strictly necessary</b> to achieve the purposes for which they were collected or until the user withdraws their consent.<br/>Users may request the deletion or modification of their data at any time by writing to <i>info@umayogaproject.com</i>."
+    },
+    "rights": {
+      "title": "9. Rights of data subjects",
+      "intro": "<b>Pursuant to Articles 15–22 of the GDPR</b>, users have the right to:",
+      "items": [
+        "Access their personal data.",
+        "Rectify inaccurate or incomplete data.",
+        "Request the erasure of their data (“right to be forgotten”).",
+        "Restrict or object to processing.",
+        "Withdraw their consent at any time.",
+        "Request data portability."
+      ],
+      "exercise": "<underline>To exercise these rights</underline>, a written request must be sent to <i>info@umayogaproject.com,</i> stating the reason and attaching an identity document.<br/>Users also have the right to lodge a complaint with the Italian Data Protection Authority (Garante per la Protezione dei Dati Personali)."
+    },
+    "changes": {
+      "title": "10. Changes to this Policy",
+      "body": "<b>UMĀ YOGA PROJECT reserves the right to amend or update</b> this Policy at any time to reflect legislative or technical changes.<br/>Changes will take effect from the date of publication on the Site. <em>Users are advised to consult this page periodically to stay informed.</em>"
+    }
+  },
+  "terms": {
+    "title": "Terms and Conditions of Use of UMĀ YOGA PROJECT",
+    "general": {
+      "title": "1. General information",
+      "body": "This document governs access to and use of the website <b>umayogaproject.com</b> (hereinafter, <i>“the Site”</i>), owned by the <b>UMĀ YOGA PROJECT</b> team, composed of <b>Alba Muzzarelli, Diletta Muzzarelli and Tiziano Sorbellini</b> (hereinafter, <i>“the Owners”</i>).<br/>Accessing, browsing and using the Site implies express acceptance of these <b>Terms of Use</b>, as well as of the <privacyLink>Privacy Policy and Cookie Policy</privacyLink> of <b>UMĀ YOGA PROJECT</b>.<br/><u>Anyone who does not intend to accept these terms is asked to refrain from using the Site.</u>"
+    },
+    "purpose": {
+      "title": "2. Purpose of the site",
+      "body": "The purpose of the Site is to <b>provide information</b> about <em>activities, retreats, workshops and projects related to yoga, meditation and holistic well-being.</em><br/>The Site also allows visitors to <b>contact the team</b> and <b>subscribe to the newsletter</b> through dedicated contact or registration forms.<br/><em>The contents of the Site are for information and general awareness purposes only</em> and do not constitute medical, psychological or professional advice of any kind."
+    },
+    "access": {
+      "title": "3. Conditions of access and use",
+      "body": "Access to the Site is <b>open and free of charge</b> for all users.<br/>Users undertake to use the Site <b>lawfully</b>, in compliance with the legislation in force, morality and public order, and not to carry out any act that could damage or compromise the functioning of the Site.<br/><u>It is strictly forbidden to:</u>",
+      "prohibited": [
+        "Use the Site for unlawful or fraudulent purposes.",
+        "Damage, disable or overload the Site or its systems.",
+        "Attempt to access restricted areas, third-party accounts or unauthorised data."
+      ],
+      "suspension": "The Owners reserve the right to suspend or restrict access to the Site for users who breach these terms."
+    },
+    "intellectualProperty": {
+      "title": "4. Content and intellectual property",
+      "body": "All contents of the Site <em>(texts, photographs, logos, graphics, videos, illustrations and design)</em> are the property of <b>UMĀ YOGA PROJECT</b> or of third parties who have authorised their use, and are protected by national and international copyright and industrial property laws.<br/>The reproduction, distribution, public communication or transformation of the contents is <b>prohibited</b> without the prior <b>written authorisation of the Owners</b>."
+    },
+    "forms": {
+      "title": "5. Contact forms and newsletter",
+      "body": "Users may send requests or subscribe to the newsletter by filling in the forms available on the Site.<br/>The personal data provided will be processed in accordance with the <privacyLink>Privacy Policy</privacyLink> in force.<br/><b>UMĀ YOGA PROJECT</b> may send informative or promotional communications only to users who have given their explicit consent, pursuant to <em>Art. 6(1)(a) of the GDPR</em>.<br/>Users may unsubscribe at any time via the link included in each email or by writing to <i>info@umayogaproject.com</i>."
+    },
+    "externalLinks": {
+      "title": "6. External links",
+      "body": "The Site may contain links to external websites managed by third parties.<br/><em>UMĀ YOGA PROJECT is not responsible for the content, policies or practices of such sites, nor does it guarantee their availability or security.</em><br/>The inclusion of external links does not in any way imply endorsement of or affiliation with <b>UMĀ YOGA PROJECT</b>."
+    },
+    "liability": {
+      "title": "7. Limitation of liability",
+      "body": "The contents of the Site are for <b>information purposes only. UMĀ YOGA PROJECT is not responsible</b> for any improper use of the information by users, nor for any decisions they make on the basis of such contents.<br/>The continuous availability of the Site and the absence of errors or interruptions in its operation are not guaranteed.<br/>The Owners shall not be liable for:",
+      "items": [
+        "Damage or loss arising from the use of, or inability to use, the Site",
+        "Viruses, cyberattacks or technical failures that may damage users’ devices",
+        "Errors in the contents or in external links."
+      ],
+      "userResponsibility": "Use of the Site is at the user’s sole responsibility."
+    },
+    "changes": {
+      "title": "8. Changes",
+      "body": "<b>UMĀ YOGA PROJECT reserves the right</b> to modify the design, contents or configuration of the Site, as well as these Terms of Use, at any time and without notice.<br/>Changes will take effect from the date of publication on this page. <em>Users are advised to consult the updated terms periodically.</em>"
+    },
+    "law": {
+      "title": "9. Governing law and jurisdiction",
+      "body": "These Terms are governed by <b>Italian law</b> and by <b>European Union law.</b><br/>Any dispute relating to the interpretation or application of these terms shall be subject to the jurisdiction of the Italian courts, unless otherwise provided by law."
+    },
+    "contact": {
+      "title": "10. Contact",
+      "body": "For any question or request relating to these Terms of Use, users may contact the <b>UMĀ YOGA PROJECT</b> team at the following email address: <em>info@umayogaproject.com</em>."
+    }
+  }
+}

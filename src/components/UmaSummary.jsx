@@ -1,7 +1,8 @@
-import { useState, useEffect, useRef, Suspense} from "react"
+import { useState, useEffect, useRef, useMemo, Suspense} from "react"
+import { useTranslation } from "react-i18next"
 import cosaFacciamo2 from "../assets/images/Cosafacciamo2.webp"
-import members from "../data/members.json"
-import galleryEntries from "../data/gallery.json"
+import { useMembers } from "../hooks/useMembers.js"
+import { useGalleryEntries } from "../hooks/useGalleryEntries.js"
 import { BodyHeart, Road } from "./Icons.jsx"
 import { useRevealOnScroll } from "../hooks/useRevealHook.jsx"
 import HorizontalGallery from "./Gallery.jsx"
@@ -19,10 +20,12 @@ import Xmasters from "../assets/images/Brands/xmasters.png"
 
 
 import ReviewsCarrousel from "./ReviewsCarrousel.jsx" 
-import reviews from "../data/lastreviews.json"
+import { useReviews } from "../hooks/useReviews.js"
 import LogosCarrousel from "./LogosCarrousel.jsx"
+import { useLocalizedPath } from "../hooks/useLanguage.js";
 
-// Gallery entries (order + alt texts) live in src/data/gallery.json.
+// Gallery entries (order + Italian alt texts) live in src/data/gallery.json;
+// translated alt texts live in src/data/i18n/<lang>/gallery.json.
 // Each id "LRxx" resolves to LRxx400px.webp (thumbnail) and LRxxfull.webp (lightbox).
 // Add new photos with: npm run photos:add -- <file-or-folder>
 const lastRetreatsFiles = import.meta.glob("../assets/images/LastRetreats/*.webp", {
@@ -33,7 +36,7 @@ const lastRetreatsFiles = import.meta.glob("../assets/images/LastRetreats/*.webp
 const resolveLastRetreatsFile = (fileName) =>
   lastRetreatsFiles[`../assets/images/LastRetreats/${fileName}`]
 
-const LastRetreatsImages = galleryEntries.flatMap(({ id, alt }) => {
+const toGalleryImages = (entries) => entries.flatMap(({ id, alt }) => {
   const thumbnail = resolveLastRetreatsFile(`${id}400px.webp`)
   const fullSize = resolveLastRetreatsFile(`${id}full.webp`)
   if (!thumbnail || !fullSize) {
@@ -57,6 +60,12 @@ const Brands = [
 ]
 
 function UmaSummary(){
+    const { t } = useTranslation(["home", "common"])
+    const localizePath = useLocalizedPath()
+    const members = useMembers()
+    const reviews = useReviews()
+    const galleryEntries = useGalleryEntries()
+    const LastRetreatsImages = useMemo(() => toGalleryImages(galleryEntries), [galleryEntries])
     const [isVisibleChiSiamo, setIsVisibleChiSiamo] = useState(false)
     const [isVisibleCosaFacciamo, setIsVisibleCosaFacciamo] = useState(false)
     const [isMobile, setIsMobile] = useState(() => (typeof window !== "undefined") && window.innerWidth <= 768)
@@ -83,15 +92,15 @@ function UmaSummary(){
         <div>
             <section id="uma-summary" className="h-auto lg:h-fit flex items-start justify-center w-full px-4 bg-claro">
                 <div className="px-2 md:px-12 relative" ref={chiSiamoRef} >
-                    <h3 className="textTitleSection py-4">CHI SIAMO</h3>
+                    <h3 className="textTitleSection py-4">{t("summary.whoWeAre")}</h3>
                     <div className="flex flex-col sm:flex-row gap-3 sm:gap-6">
                         {members.map((member, index) => (
                             <div className="flex-1 items-center justify-center transition-all duration-500 group" key={member.memberName}>
-                                <a href={`/chi-siamo/${member.memberName}`}>
+                                <a href={localizePath(`/chi-siamo/${member.memberName}`)}>
                                     <div className={`flex items-center justify-center transition-all duration-500 ease-in-out group-hover:scale-105  ${isVisibleChiSiamo ? "opacity-100 translate-y-0 " : "opacity-0 translate-y-10 "}`}>
                                         <img
                                         src={member.images?.src}
-                                        alt={`Image ${member.Name}`}
+                                        alt={t("common:images.memberPhoto", { name: member.Name })}
                                         className={`h-[250px] sm:h-[60vh] w-[60vw] sm:w-fit aspect-[9/16] object-cover shadow-lg shadow-terracota rounded-full sm:rounded-none ${index === 0 ? "sm:rounded-bl-full" : index === 2 ? "sm:rounded-tr-full" : "sm:rounded-none"}`} />
                                     </div>
                                     <div className="sm:p-2">
@@ -112,20 +121,20 @@ function UmaSummary(){
             </section>
             <section id="cosa-facciamo" className="h-auto lg:h-fit w-full flex flex-col items-start justify-center px-4 bg-claro ">
                 <div className="px-2 md:px-12">
-                    <h2 className="textTitleSection py-4">COSA FACCIAMO</h2>
+                    <h2 className="textTitleSection py-4">{t("summary.whatWeDo")}</h2>
 
                     <div ref={cosaFacciamoRef} className={`grid grid-cols-1 lg:grid-cols-4 gap-3 transition-all duration-500 ease-in-out ${isVisibleCosaFacciamo ? "opacity-100 translate-y-0 " : "opacity-0 translate-y-10 "}`}>
                         <div className="sm:col-span-1 flex flex-col justify-start items-center">
                             <div className="max-w-xl space-y-1">
-                                <h3 className="title text-center">RETREAT E WORKSHOP</h3>
+                                <h3 className="title text-center">{t("summary.retreatsTitle")}</h3>
                                 <p className="textDetail">
-                                    Creiamo esperienze che nutrono corpo e coscienza: retreat immersivi, workshop tematici e percorsi che intrecciano filosofia, pratica fisica e introspezione.
+                                    {t("summary.retreatsText")}
                                 </p>
                                 <div className="flex justify-center items-center">
                                   <div className="btn-primary justify-center items-center mt-2">
-                                      <a href="/retreat-e-workshop">
+                                      <a href={localizePath("/retreat-e-workshop")}>
                                           <button className="textButton">
-                                              SCOPRI TUTTI GLI EVENTI
+                                              {t("common:actions.discoverAllEvents")}
                                           </button>
                                       </a>
                                   </div>
@@ -137,7 +146,7 @@ function UmaSummary(){
                           <div className="w-full sm:w-[40vw] lg:w-full h-[40vh] sm:h-[50vh] lg:h-[60vh] flex items-center justify-center">
                               <img
                                   src={cosaFacciamo2}
-                                  alt="Cosa Facciamo"
+                                  alt={t("summary.imageAlt")}
                                   loading="lazy"
                                   className="w-full h-full object-cover mx-auto
                                     rounded-tl-full rounded-br-full shadow-terracota shadow-lg"
@@ -146,15 +155,15 @@ function UmaSummary(){
                         </div>
                         <div className="sm:col-span-1 flex flex-col justify-end items-center sm:items-end">
                             <div className="max-w-xl text-center space-y-1">
-                                <h3 className="title">FORMAZIONI</h3>
+                                <h3 className="title">{t("summary.trainingsTitle")}</h3>
                                 <p className="textDetail center max-w-xl">
-                                    La Formazione per insegnanti nel metodo Navakaraṇa guidata da Alba e Diletta, è un viaggio di trasformazione profonda: un percorso tecnico, esperienziale e iniziatico che unisce biomeccanica, respiro, ritmo e suono. 
+                                    {t("summary.trainingsText")}
                                 </p>
                                 <div className="flex justify-center items-center">
                                   <div className="btn-primary justify-center mt-2">
-                                      <a href="/formazioni-navakarana-vinyasa">
+                                      <a href={localizePath("/formazioni-navakarana-vinyasa")}>
                                           <button className="textButton">
-                                              SCOPRI TUTTO SULLE FORMAZIONI
+                                              {t("summary.trainingsButton")}
                                           </button>
                                       </a>
                                   </div>
@@ -173,13 +182,13 @@ function UmaSummary(){
             </section>
             <section id="eventi-passati" className="h-auto lg:h-fit w-full items-center justify-center lg:justify-evenly bg-claro flex flex-row px-4 pb-8">
                 <div className="px-2 md:px-12 overflow-hidden">
-                    <h2 className="textTitleSection py-4">ULTIMI EVENTI</h2>
+                    <h2 className="textTitleSection py-4">{t("summary.latestEvents")}</h2>
                         <Suspense fallback={<ComponentLoading />}>
                                 <HorizontalGallery images={LastRetreatsImages}/>
                         </Suspense>
-                    <h2 className="textTitleSection py-4">DICONO DI NOI</h2>
+                    <h2 className="textTitleSection py-4">{t("summary.reviewsTitle")}</h2>
                     <ReviewsCarrousel reviews={reviews}/>
-                    <h2 className="textTitleSection py-4">CHI CI HA SCELTO</h2>
+                    <h2 className="textTitleSection py-4">{t("summary.brandsTitle")}</h2>
                     <Suspense fallback={<ComponentLoading />}>
                       <LogosCarrousel logos={Brands} speed={40} pauseOnHover={true}/> 
                     </Suspense>

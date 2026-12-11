@@ -1,6 +1,9 @@
+import { useTranslation } from "react-i18next";
 import { BothFeets, BodyHeart, Road, Spiral, Wave } from "./Icons";
+import RichText from "../i18n/RichText.jsx";
 
 function Hero() {
+  const { t } = useTranslation(["home", "common"]);
   return (
     <div className="min-h-dvh max-h-dvh flex flex-col bg-gradient-to-tl from-terracota via-terracota to-dorado px-6 md:px-16 relative">
       <div className="absolute top-0 right-0 w-full h-full bg-black/30 z-10"/>
@@ -36,23 +39,23 @@ function Hero() {
       </div>
       <div className="flex-shrink-0 pb-8 sm:pb-12 md:pb-16 z-20">
         <div className="max-w-4xl mx-auto px-4">
-          <h1 className="welcomeTitle text-white mb-4 sm:mb-6 text-center">BENVENUTI A UMĀ</h1>
+          <h1 className="welcomeTitle text-white mb-4 sm:mb-6 text-center">{t("hero.title")}</h1>
           <div className="space-y-3 sm:space-y-4 mb-6 sm:mb-8">
             <p className="subtitle text-white font-light leading-relaxed text-center">
-              Umā è un movimento. Uno spazio in cui il <span className="italic">corpo</span> diventa un <span className="italic">percorso</span>, il respiro si trasforma in saggezza e la comunità si crea attraverso l' <span className="italic">esperienza condivisa</span>.
+              <RichText i18nKey="home:hero.intro" />
             </p>
             <p className="subtitle text-white font-light drop-shadow-title leading-relaxed text-center ">
-              Esploriamo, ci trasformiamo, ci <span className="font-bold">espandiamo</span> - oltre i limiti, oltre le storie, <span className="font-bold">oltre il sé</span>.
+              <RichText i18nKey="home:hero.tagline" />
             </p>
           </div>
           <div className="hidden sm:flex justify-center">
             <a 
               href="#uma-summary" 
-              aria-label="Vai alla sezione successiva"
+              aria-label={t("common:a11y.nextSection")}
               className="btn-scopri z-30 group group-hover:*"
             >
               <button className="textButton">
-                SCOPRI
+                {t("common:actions.discover")}
               </button>
             </a>
           </div>

@@ -1,9 +1,11 @@
 import { useState, useEffect, useRef } from "react"
+import { useTranslation } from "react-i18next"
 import { ArrowUp, NextSlideArrow, PrevSlideArrow } from "./Icons"
 import { useRevealOnScroll } from "../hooks/useRevealHook.jsx"
 
 
 function ReviewsCarrousel({ reviews }) {
+  const { t } = useTranslation()
   const autoPlayInterval = 5000; // 5 seconds
   const [currentIndex, setCurrentIndex] = useState(0)
   const [isVisible, setIsVisible] = useState(false)
@@ -223,7 +225,7 @@ function ReviewsCarrousel({ reviews }) {
                         }}
                         className="flex items-center gap-2 text-oscuro hover:text-oscuro/60 transition-colors duration-200 group"
                       >
-                        <span className="font-normal">{isExpanded ? "Comprimi" : "Leggi di più"}</span>
+                        <span className="font-normal">{isExpanded ? t("reviews.collapse") : t("reviews.readMore")}</span>
                         <ArrowUp
                           className={`w-4 h-4 -rotate-180 transition-transform duration-200 ${
                             isExpanded ? "rotate-0" : ""
@@ -263,7 +265,7 @@ function ReviewsCarrousel({ reviews }) {
                 onClick={prevSlide}
                 disabled={isTransitioning}
                 className="absolute left-0 md:left-0 top-1/2 -translate-y-1/2 rounded-full transition-all duration-300 text-oscuro z-30 disabled:opacity-50"
-                aria-label="Previous review"
+                aria-label={t("reviews.previous")}
               >
                 <PrevSlideArrow />
               </button>
@@ -272,7 +274,7 @@ function ReviewsCarrousel({ reviews }) {
                 onClick={nextSlide}
                 disabled={isTransitioning}
                 className="absolute right-0 md:right-0 top-1/2 -translate-y-1/2 rounded-full transition-all duration-300 text-oscuro z-30 disabled:opacity-50"
-                aria-label="Next review"
+                aria-label={t("reviews.next")}
               >
                 <NextSlideArrow />
               </button>
@@ -288,7 +290,7 @@ function ReviewsCarrousel({ reviews }) {
                 className={`h-2 rounded-full transition-all duration-300 ${
                   idx === currentIndex ? "bg-dorado w-8" : "bg-oscuro/30 hover:bg-oscuro/60 w-2"
                 }`}
-                aria-label={`Go to review ${idx + 1}`}
+                aria-label={t("reviews.goTo", { number: idx + 1 })}
               />
             ))}
           </div>

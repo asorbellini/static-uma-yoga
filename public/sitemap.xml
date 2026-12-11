@@ -1,112 +1,596 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
 <loc>https://www.umayogaproject.com/</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/"/>
+<changefreq>weekly</changefreq>
+<priority>1.0</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/"/>
+<changefreq>weekly</changefreq>
+<priority>1.0</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/"/>
 <changefreq>weekly</changefreq>
 <priority>1.0</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/chi-siamo</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/chi-siamo"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/chi-siamo"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/chi-siamo"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/chi-siamo"/>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/chi-siamo</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/chi-siamo"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/chi-siamo"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/chi-siamo"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/chi-siamo"/>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/chi-siamo</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/chi-siamo"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/chi-siamo"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/chi-siamo"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/chi-siamo"/>
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/navakarana-vinyasa</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/navakarana-vinyasa"/>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/navakarana-vinyasa</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/navakarana-vinyasa"/>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/navakarana-vinyasa</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/navakarana-vinyasa"/>
 <changefreq>weekly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/anubhuti</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/anubhuti"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/anubhuti"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/anubhuti"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/anubhuti"/>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/anubhuti</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/anubhuti"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/anubhuti"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/anubhuti"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/anubhuti"/>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/anubhuti</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/anubhuti"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/anubhuti"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/anubhuti"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/anubhuti"/>
 <changefreq>weekly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/retreat-e-workshop</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat-e-workshop"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat-e-workshop"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat-e-workshop"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat-e-workshop"/>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/retreat-e-workshop</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat-e-workshop"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat-e-workshop"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat-e-workshop"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat-e-workshop"/>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/retreat-e-workshop</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat-e-workshop"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat-e-workshop"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat-e-workshop"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat-e-workshop"/>
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/contatti</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/contatti"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/contatti"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/contatti"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/contatti"/>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/contatti</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/contatti"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/contatti"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/contatti"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/contatti"/>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/contatti</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/contatti"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/contatti"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/contatti"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/contatti"/>
 <changefreq>weekly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/press-e-media</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/press-e-media"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/press-e-media"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/press-e-media"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/press-e-media"/>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/press-e-media</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/press-e-media"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/press-e-media"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/press-e-media"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/press-e-media"/>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/press-e-media</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/press-e-media"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/press-e-media"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/press-e-media"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/press-e-media"/>
 <changefreq>weekly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/formazioni-navakarana-vinyasa</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/formazioni-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/formazioni-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/formazioni-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/formazioni-navakarana-vinyasa"/>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/formazioni-navakarana-vinyasa</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/formazioni-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/formazioni-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/formazioni-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/formazioni-navakarana-vinyasa"/>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/formazioni-navakarana-vinyasa</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/formazioni-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/formazioni-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/formazioni-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/formazioni-navakarana-vinyasa"/>
 <changefreq>weekly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/chi-siamo/alba-muzzarelli</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/chi-siamo/alba-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/chi-siamo/alba-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/chi-siamo/alba-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/chi-siamo/alba-muzzarelli"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/chi-siamo/alba-muzzarelli</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/chi-siamo/alba-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/chi-siamo/alba-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/chi-siamo/alba-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/chi-siamo/alba-muzzarelli"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/chi-siamo/alba-muzzarelli</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/chi-siamo/alba-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/chi-siamo/alba-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/chi-siamo/alba-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/chi-siamo/alba-muzzarelli"/>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/chi-siamo/diletta-muzzarelli</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/chi-siamo/diletta-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/chi-siamo/diletta-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/chi-siamo/diletta-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/chi-siamo/diletta-muzzarelli"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/chi-siamo/diletta-muzzarelli</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/chi-siamo/diletta-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/chi-siamo/diletta-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/chi-siamo/diletta-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/chi-siamo/diletta-muzzarelli"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/chi-siamo/diletta-muzzarelli</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/chi-siamo/diletta-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/chi-siamo/diletta-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/chi-siamo/diletta-muzzarelli"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/chi-siamo/diletta-muzzarelli"/>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/chi-siamo/tiziano-sorbellini</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/chi-siamo/tiziano-sorbellini"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/chi-siamo/tiziano-sorbellini"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/chi-siamo/tiziano-sorbellini"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/chi-siamo/tiziano-sorbellini"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/chi-siamo/tiziano-sorbellini</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/chi-siamo/tiziano-sorbellini"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/chi-siamo/tiziano-sorbellini"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/chi-siamo/tiziano-sorbellini"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/chi-siamo/tiziano-sorbellini"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/chi-siamo/tiziano-sorbellini</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/chi-siamo/tiziano-sorbellini"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/chi-siamo/tiziano-sorbellini"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/chi-siamo/tiziano-sorbellini"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/chi-siamo/tiziano-sorbellini"/>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/retreat/retreat-spirito-guerriero</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/retreat-spirito-guerriero"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/retreat-spirito-guerriero"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/retreat-spirito-guerriero"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/retreat-spirito-guerriero"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/retreat/retreat-spirito-guerriero</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/retreat-spirito-guerriero"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/retreat-spirito-guerriero"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/retreat-spirito-guerriero"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/retreat-spirito-guerriero"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/retreat/retreat-spirito-guerriero</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/retreat-spirito-guerriero"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/retreat-spirito-guerriero"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/retreat-spirito-guerriero"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/retreat-spirito-guerriero"/>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/workshop/workshop-essenziali-di-navakarana-vinyasa</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/workshop/workshop-essenziali-di-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/workshop/workshop-essenziali-di-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/workshop/workshop-essenziali-di-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/workshop/workshop-essenziali-di-navakarana-vinyasa"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/workshop/workshop-essenziali-di-navakarana-vinyasa</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/workshop/workshop-essenziali-di-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/workshop/workshop-essenziali-di-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/workshop/workshop-essenziali-di-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/workshop/workshop-essenziali-di-navakarana-vinyasa"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/workshop/workshop-essenziali-di-navakarana-vinyasa</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/workshop/workshop-essenziali-di-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/workshop/workshop-essenziali-di-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/workshop/workshop-essenziali-di-navakarana-vinyasa"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/workshop/workshop-essenziali-di-navakarana-vinyasa"/>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/workshop/il-coraggio-di-essere</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/workshop/il-coraggio-di-essere"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/workshop/il-coraggio-di-essere"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/workshop/il-coraggio-di-essere"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/workshop/il-coraggio-di-essere"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/workshop/il-coraggio-di-essere</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/workshop/il-coraggio-di-essere"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/workshop/il-coraggio-di-essere"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/workshop/il-coraggio-di-essere"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/workshop/il-coraggio-di-essere"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/workshop/il-coraggio-di-essere</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/workshop/il-coraggio-di-essere"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/workshop/il-coraggio-di-essere"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/workshop/il-coraggio-di-essere"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/workshop/il-coraggio-di-essere"/>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/retreat/indomito-retreat-di-navakarana-yoga</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/indomito-retreat-di-navakarana-yoga"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/indomito-retreat-di-navakarana-yoga"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/indomito-retreat-di-navakarana-yoga"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/indomito-retreat-di-navakarana-yoga"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/retreat/indomito-retreat-di-navakarana-yoga</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/indomito-retreat-di-navakarana-yoga"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/indomito-retreat-di-navakarana-yoga"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/indomito-retreat-di-navakarana-yoga"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/indomito-retreat-di-navakarana-yoga"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/retreat/indomito-retreat-di-navakarana-yoga</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/indomito-retreat-di-navakarana-yoga"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/indomito-retreat-di-navakarana-yoga"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/indomito-retreat-di-navakarana-yoga"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/indomito-retreat-di-navakarana-yoga"/>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/workshop/morning-escape</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/workshop/morning-escape"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/workshop/morning-escape"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/workshop/morning-escape"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/workshop/morning-escape"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/workshop/morning-escape</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/workshop/morning-escape"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/workshop/morning-escape"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/workshop/morning-escape"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/workshop/morning-escape"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/workshop/morning-escape</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/workshop/morning-escape"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/workshop/morning-escape"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/workshop/morning-escape"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/workshop/morning-escape"/>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/retreat/cappadocia-yoga-retreat</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/cappadocia-yoga-retreat"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/cappadocia-yoga-retreat"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/cappadocia-yoga-retreat"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/cappadocia-yoga-retreat"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/retreat/cappadocia-yoga-retreat</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/cappadocia-yoga-retreat"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/cappadocia-yoga-retreat"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/cappadocia-yoga-retreat"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/cappadocia-yoga-retreat"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/retreat/cappadocia-yoga-retreat</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/cappadocia-yoga-retreat"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/cappadocia-yoga-retreat"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/cappadocia-yoga-retreat"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/cappadocia-yoga-retreat"/>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/retreat/tapas-ritiro-intensivo</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/tapas-ritiro-intensivo"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/tapas-ritiro-intensivo"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/tapas-ritiro-intensivo"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/tapas-ritiro-intensivo"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/retreat/tapas-ritiro-intensivo</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/tapas-ritiro-intensivo"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/tapas-ritiro-intensivo"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/tapas-ritiro-intensivo"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/tapas-ritiro-intensivo"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/retreat/tapas-ritiro-intensivo</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/tapas-ritiro-intensivo"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/tapas-ritiro-intensivo"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/tapas-ritiro-intensivo"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/tapas-ritiro-intensivo"/>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/retreat/viaggio-yoga-cappadocia</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/viaggio-yoga-cappadocia"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/viaggio-yoga-cappadocia"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/viaggio-yoga-cappadocia"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/viaggio-yoga-cappadocia"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/retreat/viaggio-yoga-cappadocia</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/viaggio-yoga-cappadocia"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/viaggio-yoga-cappadocia"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/viaggio-yoga-cappadocia"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/viaggio-yoga-cappadocia"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/retreat/viaggio-yoga-cappadocia</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/viaggio-yoga-cappadocia"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/viaggio-yoga-cappadocia"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/viaggio-yoga-cappadocia"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/viaggio-yoga-cappadocia"/>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/retreat/tapas-ritiro-intensivo-2026</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/tapas-ritiro-intensivo-2026"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/tapas-ritiro-intensivo-2026"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/tapas-ritiro-intensivo-2026"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/tapas-ritiro-intensivo-2026"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/retreat/tapas-ritiro-intensivo-2026</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/tapas-ritiro-intensivo-2026"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/tapas-ritiro-intensivo-2026"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/tapas-ritiro-intensivo-2026"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/tapas-ritiro-intensivo-2026"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/retreat/tapas-ritiro-intensivo-2026</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/tapas-ritiro-intensivo-2026"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/tapas-ritiro-intensivo-2026"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/tapas-ritiro-intensivo-2026"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/tapas-ritiro-intensivo-2026"/>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/retreat/viaggio-yoga-cappadocia-2027</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/viaggio-yoga-cappadocia-2027"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/viaggio-yoga-cappadocia-2027"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/viaggio-yoga-cappadocia-2027"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/viaggio-yoga-cappadocia-2027"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/retreat/viaggio-yoga-cappadocia-2027</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/viaggio-yoga-cappadocia-2027"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/viaggio-yoga-cappadocia-2027"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/viaggio-yoga-cappadocia-2027"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/viaggio-yoga-cappadocia-2027"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/retreat/viaggio-yoga-cappadocia-2027</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/viaggio-yoga-cappadocia-2027"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/viaggio-yoga-cappadocia-2027"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/viaggio-yoga-cappadocia-2027"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/viaggio-yoga-cappadocia-2027"/>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
 <loc>https://www.umayogaproject.com/retreat/viaggio-yoga-marocco-2027</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/viaggio-yoga-marocco-2027"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/viaggio-yoga-marocco-2027"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/viaggio-yoga-marocco-2027"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/viaggio-yoga-marocco-2027"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/en/retreat/viaggio-yoga-marocco-2027</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/viaggio-yoga-marocco-2027"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/viaggio-yoga-marocco-2027"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/viaggio-yoga-marocco-2027"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/viaggio-yoga-marocco-2027"/>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.umayogaproject.com/es/retreat/viaggio-yoga-marocco-2027</loc>
+<xhtml:link rel="alternate" hreflang="it" href="https://www.umayogaproject.com/retreat/viaggio-yoga-marocco-2027"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.umayogaproject.com/en/retreat/viaggio-yoga-marocco-2027"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://www.umayogaproject.com/es/retreat/viaggio-yoga-marocco-2027"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.umayogaproject.com/retreat/viaggio-yoga-marocco-2027"/>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>

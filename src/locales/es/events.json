@@ -1,0 +1,33 @@
+{
+  "heroTitle": "RETIROS Y TALLERES",
+  "intro": [
+    "Unimos el arte del movimiento con la profundidad de la búsqueda interior: a través del cuerpo liberamos emociones, a través de la presencia superamos los límites.",
+    "En los retiros de UMĀ celebramos tanto la unidad como la individualidad. Nuestra casa es el espacio que creamos junto a quienes participan: nos movemos, respiramos y nos expandimos juntos, honrando lo que nos une y lo que nos hace maravillosamente únicos.",
+    "Un solo ritmo. Muchas voces. Un solo sendero. Muchos viajes"
+  ],
+  "upcoming": "PRÓXIMOS EVENTOS",
+  "past": "EVENTOS PASADOS",
+  "card": {
+    "dateLabel": "FECHA:",
+    "placeLabel": "LUGAR:",
+    "discover": "Descubre",
+    "discoverAbout": "Descubre más sobre {{title}}"
+  },
+  "types": {
+    "retreat": "Retiro",
+    "workshop": "Taller"
+  },
+  "detail": {
+    "notFound": "Evento no encontrado",
+    "pastEvent": "Este evento ya ha pasado.",
+    "dateRange": "Del {{start}} al {{end}}",
+    "details": "Detalles",
+    "dayLabel": "Día:",
+    "daySchedule": "{{date}}, de {{start}} a {{end}}",
+    "startLabel": "Inicio:",
+    "endLabel": "Fin:",
+    "placeLabel": "Lugar:",
+    "categoryLabel": "Categoría:",
+    "organizers": "ORGANIZADORES"
+  }
+}

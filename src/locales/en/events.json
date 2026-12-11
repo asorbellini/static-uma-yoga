@@ -1,0 +1,33 @@
+{
+  "heroTitle": "RETREATS & WORKSHOPS",
+  "intro": [
+    "We unite the art of movement with the depth of inner inquiry: through the body we release emotions, through presence we move beyond our limits.",
+    "At UMĀ retreats we celebrate both unity and individuality. Our home is the space we create together with those who join us: we move, breathe and expand together, honouring what unites us and what makes us wonderfully unique.",
+    "One rhythm. Many voices. One path. Many journeys"
+  ],
+  "upcoming": "UPCOMING EVENTS",
+  "past": "PAST EVENTS",
+  "card": {
+    "dateLabel": "DATE:",
+    "placeLabel": "LOCATION:",
+    "discover": "Discover",
+    "discoverAbout": "Learn more about {{title}}"
+  },
+  "types": {
+    "retreat": "Retreat",
+    "workshop": "Workshop"
+  },
+  "detail": {
+    "notFound": "Event not found",
+    "pastEvent": "This event has already taken place.",
+    "dateRange": "From {{start}} to {{end}}",
+    "details": "Details",
+    "dayLabel": "Day:",
+    "daySchedule": "{{date}}, from {{start}} to {{end}}",
+    "startLabel": "Start:",
+    "endLabel": "End:",
+    "placeLabel": "Location:",
+    "categoryLabel": "Category:",
+    "organizers": "ORGANIZERS"
+  }
+}

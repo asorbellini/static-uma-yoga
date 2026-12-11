@@ -3,14 +3,19 @@
  * Validates src/data/retreats.json so every event has all the fields the
  * pages (RetreateWorkshop.jsx, ReWDetail.jsx) rely on.
  * Exits 1 and prints errors grouped by event when something is wrong.
+ * Also warns (without failing) about events missing their English/Spanish
+ * translations in src/data/i18n/<lang>/retreats.json.
  */
 import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { DATA_SCHEMAS, findMissingTranslations } from '../src/i18n/dataSchemas.js';
+import { PREFIXED_LANGUAGES } from '../src/i18n/languages.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_FILE = path.join(ROOT, 'src', 'data', 'retreats.json');
 const PUBLIC_DIR = path.join(ROOT, 'public');
+const translationFile = (lang) => path.join(ROOT, 'src', 'data', 'i18n', lang, 'retreats.json');
 
 const EVENT_TYPES = ['retreat', 'workshop'];
 
@@ -166,6 +171,32 @@ function validateEvent(event) {
   return errors;
 }
 
+// Warnings only: missing translations fall back to Italian at runtime.
+function warnMissingTranslations(events) {
+  const { keyField, translatable } = DATA_SCHEMAS.retreats;
+  for (const lang of PREFIXED_LANGUAGES) {
+    const file = translationFile(lang);
+    let overlay = {};
+    if (existsSync(file)) {
+      try {
+        overlay = JSON.parse(readFileSync(file, 'utf8'));
+      } catch (err) {
+        console.warn(`events:check warning: cannot read ${path.relative(ROOT, file)}: ${err.message}`);
+        continue;
+      }
+    }
+    const missing = events
+      .filter((event) => event && typeof event === 'object' && isNonEmptyString(event[keyField]))
+      .map((event) => [event[keyField], findMissingTranslations(event, overlay[event[keyField]], translatable)])
+      .filter(([, paths]) => paths.length > 0);
+    if (missing.length === 0) continue;
+    console.warn(`events:check warning: ${missing.length} event(s) not fully translated to "${lang}" (Italian is shown instead):`);
+    for (const [slug, paths] of missing) {
+      console.warn(`  ${slug}: ${paths.length > 5 ? `${paths.slice(0, 5).join(', ')} … (+${paths.length - 5})` : paths.join(', ')}`);
+    }
+  }
+}
+
 function main() {
   let events;
   try {
@@ -210,6 +241,7 @@ function main() {
     process.exit(1);
   }
 
+  warnMissingTranslations(events);
   console.log(`events:check OK: ${events.length} events valid.`);
 }
 

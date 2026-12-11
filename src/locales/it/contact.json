@@ -1,0 +1,24 @@
+{
+  "title": "Contatti",
+  "intro": "Hai una domanda? Scrivici pure qui sotto.<br/>Promesso: niente risposte automatiche, solo persone vere.",
+  "form": {
+    "name": "Nome",
+    "surname": "Cognome",
+    "subject": "Questione",
+    "email": "E-Mail",
+    "message": "Messaggio",
+    "consent": "Ho letto e accetto i <terms>Termini e Condizioni</terms> e <privacy>l'Informativa sulla Privacy</privacy> di UMĀ YOGA PROJECT.",
+    "send": "Invia",
+    "sending": "Inviando...",
+    "success": "Messaggio inviato con successo!",
+    "receivedTitle": "Messaggio Ricevuto!",
+    "receivedText": "Ti risponderemo al più presto. Grazie."
+  },
+  "errors": {
+    "required": "Si prega di compilare tutti i campi richiesti.",
+    "consent": "Devi accettare l'Informativa sulla Privacy per procedere.",
+    "captcha": "Si prega di completare il controllo di sicurezza (hCaptcha).",
+    "sendFailed": "Errore durante l'invio.",
+    "network": "Si è verificato un problema di rete durante l'invio."
+  }
+}

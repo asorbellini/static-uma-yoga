@@ -57,6 +57,25 @@ export default {
     priority: 0.8
   },
   
+  // Per-language overrides (keys: it, en, es). Italian matches the defaults above.
+  localized: {
+    it: {
+      title: 'UMĀ YOGA PROJECT - Yoga Retreats & Workshops Transformative',
+      description: "Umā è un movimento. Uno spazio in cui il corpo diventa un percorso, il respiro si trasforma in saggezza e la comunità si crea attraverso l' esperienza condivisa.",
+      locale: 'it_IT'
+    },
+    en: {
+      title: 'UMĀ YOGA PROJECT - Transformative Yoga Retreats & Workshops',
+      description: 'Umā is a movement. A space where the body becomes a path, the breath turns into wisdom and community is built through shared experience.',
+      locale: 'en_US'
+    },
+    es: {
+      title: 'UMĀ YOGA PROJECT - Retiros y talleres de yoga transformadores',
+      description: 'Umā es un movimiento. Un espacio en el que el cuerpo se convierte en un camino, la respiración se transforma en sabiduría y la comunidad se crea a través de la experiencia compartida.',
+      locale: 'es_ES'
+    }
+  },
+
   // Canonical URLs
   canonical: {
     enabled: true,

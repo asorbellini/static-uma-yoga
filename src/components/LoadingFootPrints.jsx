@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { useTranslation } from 'react-i18next';
 import { LeftFootPrint, RightFootPrint } from './Icons.jsx';
 
 export const LoadingFootPrints = ({ 
@@ -53,17 +54,20 @@ export const LoadingFootPrints = ({
 };
 
 // Componente de loading para páginas completas
-export const PageLoading = () => (
-    <div className="h-screen w-screen flex items-center justify-center overflow-hidden">
-        <div className='max-w-full'>
-            <LoadingFootPrints 
-                message='Caricamento pagina...'
-                size="medium" 
-                color='#A66C5B'
-            />
+export const PageLoading = () => {
+    const { t } = useTranslation();
+    return (
+        <div className="h-screen w-screen flex items-center justify-center overflow-hidden">
+            <div className='max-w-full'>
+                <LoadingFootPrints 
+                    message={t('loading.page')}
+                    size="medium" 
+                    color='#A66C5B'
+                />
+            </div>
         </div>
-    </div>
-);
+    );
+};
 
 // Componente de loading para componentes específicos
 export const ComponentLoading = () => (

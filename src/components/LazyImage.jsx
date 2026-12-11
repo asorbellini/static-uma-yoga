@@ -1,4 +1,5 @@
 import { useEffect, useImperativeHandle, forwardRef } from 'react'
+import { useTranslation } from 'react-i18next'
 import { useLazyImage } from '../hooks/useLazyImage'
 import { BothFeets } from './Icons'
 import { LoadingFootPrints} from './LoadingFootPrints.jsx'
@@ -28,6 +29,7 @@ const LazyImage = forwardRef(({
   showLoadingIndicator = true,
   ...props
   }, ref) => {
+    const { t } = useTranslation()
     const {
       imgRef,
       imageState,
@@ -101,7 +103,7 @@ const LazyImage = forwardRef(({
         <div className="absolute inset-0 flex items-center justify-center bg-red-100 text-red-600 text-sm rounded-lg">
           <div className="text-center">
             <div className="text-2xl mb-2"><BothFeets fillColor="#A66C5B" /></div>
-            <div>Errore durante il caricamento dell'immagine</div>
+            <div>{t('images.loadError')}</div>
           </div>
         </div>
       )}

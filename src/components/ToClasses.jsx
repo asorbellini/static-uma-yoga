@@ -1,8 +1,12 @@
 import { useState, useEffect, useRef } from "react"
+import { useTranslation } from "react-i18next"
 import ToClassesImage from "../assets/images/ToClassesImage.png"
 import { useRevealOnScroll } from "../hooks/useRevealHook.jsx"
+import { useLocalizedPath } from "../hooks/useLanguage.js";
 
 function ToClasses(){
+    const { t } = useTranslation()
+    const localizePath = useLocalizedPath()
     const [isVisible, setIsVisible] = useState(false)
     const [isMobile, setIsMobile] = useState(false)
     const sectionRef = useRef(null)
@@ -34,15 +38,15 @@ function ToClasses(){
                         }`}
                     >
                         <h2 className="text-2xl md:text-4xl font-light leading-snug mb-4 text-center md:text-left">
-                            SCOPRI LE CLASSI DI UMĀ YOGA 
+                            {t("toClasses.title")}
                         </h2>
                         <p className="text-lg md:text-2xl font-light leading-snug mb-8 text-center md:text-left">
-                            Pratica dove vuoi seguendo i nostri corsi in live streaming o comincia un percorso yoga personalizzato online.
+                            {t("toClasses.text")}
                         </p>
                         <div className={`${isMobile ? "flex justify-center" : ""}`}>
-                            <a href="/classi" target="_blank">
+                            <a href={localizePath("/classi")} target="_blank">
                                 <button className="bg-verdeBosque text-white px-6 py-3 text-sm tracking-wide hover:bg-verdeOliva">
-                                    SCORPI DI PIU
+                                    {t("toClasses.button")}
                                 </button>
                             </a>
                         </div>
@@ -58,7 +62,7 @@ function ToClasses(){
                         >
                         <img
                             src={ToClassesImage}
-                            alt="Diletta practising"
+                            alt={t("toClasses.imageAlt")}
                             className="w-full h-full object-cover"
                         />
                         </div>

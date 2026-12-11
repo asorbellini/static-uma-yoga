@@ -1,7 +1,10 @@
 import { BothFeets, BodyHeart, Road, Spiral } from "../components/Icons.jsx"
 import ContactForm from "../components/ContactForm.jsx"
+import { useTranslation } from "react-i18next"
+import RichText from "../i18n/RichText.jsx"
 
 function ContactUs() {
+    const { t } = useTranslation("contact")
     return(
         <div className="min-h-dvh w-full">
             <div className="relative min-h-dvh w-full flex flex-col justify-center items-center text-white bg-gradient-to-br from-dorado to-verdeBosque py-16" >
@@ -35,8 +38,8 @@ function ContactUs() {
                         </div>
                     </div>
                     <div className="z-30 px-12 py-4 md:py-8">
-                        <h1 className="textTitleSection tracking-wider uppercase py-4 text-white drop-shadow-title">Contatti </h1>
-                        <p className="textDetail font-normal text-center text-white drop-shadow-text">Hai una domanda? Scrivici pure qui sotto.<br />Promesso: niente risposte automatiche, solo persone vere.</p>
+                        <h1 className="textTitleSection tracking-wider uppercase py-4 text-white drop-shadow-title">{t("title")}</h1>
+                        <p className="textDetail font-normal text-center text-white drop-shadow-text"><RichText i18nKey="contact:intro" /></p>
                     </div>
                 </div> 
                 <ContactForm />

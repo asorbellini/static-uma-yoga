@@ -1,0 +1,31 @@
+{
+  "whatIsTitle": "¿QUÉ ES ANUBHŪTI?",
+  "whatIsText": "Anubhūti NO es un método: es un complejo mecanismo de prácticas que valoran la naturaleza del ser humano como experiencia viva, como proceso de evolución constante, como universo dentro de infinitos universos en movimiento. Somos un cuerpo que vive, respira y actúa… y nuestro cuerpo es nuestro tiempo, nuestro espacio y, sobre todo, un contenedor de memorias que van más allá de la memoria mental a la que estamos acostumbrados. Anubhūti, palabra de origen sánscrito, ha evolucionado con el tiempo: desde su significado original de “experiencia de uniones místicas” o “experiencia que moldea”, se ha fragmentado en la lengua india en conceptos como “emoción”, “sensación” y “percepción”. Nosotros, a través de este camino, trabajamos sobre cada uno de estos conceptos modernos con el objetivo final de volver al sentido profundo del término: crear una experiencia que moldee, que transforme.",
+  "whyTitle": "Por qué elegir Anubhūti:",
+  "whyText": "Anubhūti es una práctica que te invita a volver a ti a través del cuerpo, el movimiento libre, el enfoque lúdico y la escucha profunda. No se trata de imitar formas externas, sino de explorar de manera auténtica y guiada tu propio universo sensorial, reconectando con las emociones, con los demás y con todo lo que nos rodea. Es un viaje que parte del cuerpo y se expande, transformando cada gesto en conciencia y cada experiencia en una oportunidad de presencia. Anubhūti abre un espacio en el que redescubrir tu verdad interior, a través de un lenguaje hecho de sensaciones, conexiones y libertad expresiva.",
+  "pillars": [
+    {
+      "title": "Metáforas y poesía",
+      "text": "Anubhūti habla al corazón antes que a la mente. Utiliza metáforas y poesía como herramientas de apertura, no para explicar, sino para evocar. El lenguaje poético no es adorno, sino un medio para acceder a niveles más profundos de la percepción, donde el sentido se revela a través de imágenes, sensaciones e intuiciones. Las metáforas se convierten en puentes entre lo visible y lo invisible, entre lo que se siente pero no se sabe decir y lo que espera ser reconocido. En este espacio simbólico, el practicante no sigue conceptos rígidos, sino que se deja guiar por sugerencias vivas que hablan directamente al alma, despertando recuerdos, emociones y verdades olvidadas",
+      "closing": ""
+    },
+    {
+      "title": "La conexión como práctica viva",
+      "text": "Anubhūti propone actividades que guían hacia una reconexión profunda: con uno mismo, con el otro, con el momento presente y con todo lo que vive a nuestro alrededor. A través del movimiento compartido, la escucha recíproca, la mirada consciente y la apertura sensorial, se crea un espacio en el que la separación se disuelve y se redescubre el sentido de pertenencia. Cada experiencia se convierte en una invitación a percibir la interdependencia entre cuerpos, emociones, respiraciones y entornos. La práctica estimula una presencia activa, arraigada y sensible, que convierte cada gesto en relación, cada encuentro en posibilidad, cada instante en un puente entre el interior y el exterior.",
+      "closing": ""
+    },
+    {
+      "title": "El juego como puerta de acceso a la autenticidad",
+      "text": "Anubhūti integra el enfoque lúdico como clave de apertura, de libertad y de verdad. El juego, en este contexto, no es evasión, sino un espacio vivo de exploración profunda. A través del movimiento espontáneo, la ironía, la improvisación y el contacto ligero con el otro, se activa una ligereza consciente que libera del control y permite acceder a partes auténticas de uno mismo. Anubhūti trabaja en profundidad, incluso cuando parece sencillo. Incluso detrás de ejercicios que parecen casi infantiles – como un gesto, un sonido, una mirada – se revela el retrato sutil de nuestros hábitos: posturas mentales, automatismos emocionales, defensas aprendidas.",
+      "closing": "Es ahí donde empieza la transformación."
+    }
+  ],
+  "proposals": {
+    "title": "Propuestas",
+    "bookType": "LIBRO: {{type}}",
+    "getItOn": "Puedes conseguirlo en:",
+    "getItOnVia": "Conseguirlo en {{via}}",
+    "listenOn": "Puedes escucharlo en:",
+    "listenOnVia": "Escucharlo en {{via}}"
+  }
+}

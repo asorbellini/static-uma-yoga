@@ -1,0 +1,24 @@
+{
+  "title": "Contact",
+  "intro": "Got a question? Just write to us below.<br/>We promise: no automated replies, only real people.",
+  "form": {
+    "name": "First name",
+    "surname": "Last name",
+    "subject": "Subject",
+    "email": "Email",
+    "message": "Message",
+    "consent": "I have read and accept the <terms>Terms and Conditions</terms> and the <privacy>Privacy Policy</privacy> of UMĀ YOGA PROJECT.",
+    "send": "Send",
+    "sending": "Sending...",
+    "success": "Message sent successfully!",
+    "receivedTitle": "Message received!",
+    "receivedText": "We will get back to you as soon as possible. Thank you."
+  },
+  "errors": {
+    "required": "Please fill in all required fields.",
+    "consent": "You must accept the Privacy Policy to continue.",
+    "captcha": "Please complete the security check (hCaptcha).",
+    "sendFailed": "An error occurred while sending.",
+    "network": "A network problem occurred while sending."
+  }
+}

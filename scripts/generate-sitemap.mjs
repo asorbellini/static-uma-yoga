@@ -1,17 +1,20 @@
 #!/usr/bin/env node
 /**
  * Generates public/sitemap.xml from:
- *  - the static routes declared in src/App.jsx (dynamic, catch-all and excluded routes are skipped)
+ *  - the static routes declared in src/routes/paths.js (dynamic and excluded routes are skipped)
  *  - member pages /chi-siamo/:memberName from src/data/members.json
  *  - event pages /:type/:slug from src/data/retreats.json
+ * Every page is emitted once per language (it unprefixed, /en, /es) with
+ * xhtml:link hreflang alternates (x-default = Italian).
  * The site origin is taken from seo.config.js (canonical.baseUrl).
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
+import { STATIC_ROUTE_PATHS } from '../src/routes/paths.js';
+import { DEFAULT_LANGUAGE, SUPPORTED_LANGUAGES, localizePath } from '../src/i18n/languages.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const APP_FILE = path.join(ROOT, 'src', 'App.jsx');
 const MEMBERS_FILE = path.join(ROOT, 'src', 'data', 'members.json');
 const EVENTS_FILE = path.join(ROOT, 'src', 'data', 'retreats.json');
 const OUTPUT_FILE = path.join(ROOT, 'public', 'sitemap.xml');
@@ -37,9 +40,7 @@ const escapeXml = (value) =>
   value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
 
 function staticRoutes() {
-  const source = readFileSync(APP_FILE, 'utf8');
-  const routes = [...source.matchAll(/<Route\s+[^>]*path="([^"]+)"/g)].map((m) => m[1]);
-  return routes.filter((route) => !route.includes(':') && !route.includes('*') && !EXCLUDED_ROUTES.has(route));
+  return STATIC_ROUTE_PATHS.filter((route) => !EXCLUDED_ROUTES.has(route));
 }
 
 function memberRoutes() {
@@ -60,15 +61,28 @@ const entries = [
   ...eventRoutes().map((route) => ({ route, priority: DETAIL_PRIORITY })),
 ];
 
+const toUrl = (route) => (route === '/' ? `${ORIGIN}/` : `${ORIGIN}${route}`);
+
+const alternateLinks = (route) =>
+  [...SUPPORTED_LANGUAGES.map((lang) => [lang, lang]), ['x-default', DEFAULT_LANGUAGE]]
+    .map(
+      ([hreflang, lang]) =>
+        `<xhtml:link rel="alternate" hreflang="${hreflang}" href="${escapeXml(toUrl(localizePath(route, lang)))}"/>`
+    )
+    .join('\n');
+
 const seen = new Set();
 const urls = entries
   .filter(({ route }) => (seen.has(route) ? false : seen.add(route)))
-  .map(({ route, priority }) => {
-    const loc = route === '/' ? `${ORIGIN}/` : `${ORIGIN}${route}`;
-    return `<url>\n<loc>${escapeXml(loc)}</loc>\n<changefreq>${CHANGEFREQ}</changefreq>\n<priority>${priority}</priority>\n</url>`;
+  .flatMap(({ route, priority }) => {
+    const alternates = alternateLinks(route);
+    return SUPPORTED_LANGUAGES.map(
+      (lang) =>
+        `<url>\n<loc>${escapeXml(toUrl(localizePath(route, lang)))}</loc>\n${alternates}\n<changefreq>${CHANGEFREQ}</changefreq>\n<priority>${priority}</priority>\n</url>`
+    );
   });
 
-const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
+const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`;
 
 writeFileSync(OUTPUT_FILE, xml);
 console.log(`sitemap.xml generated with ${urls.length} URLs`);

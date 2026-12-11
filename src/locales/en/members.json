@@ -1,0 +1,15 @@
+{
+  "training": "Training",
+  "biography": "Biography",
+  "followMe": "Follow me on",
+  "discoverClasses": "DISCOVER MY CLASSES",
+  "discoverProposals": "DISCOVER MY OFFERINGS",
+  "practiceWithMe": "Practise with me online and in {{city}}",
+  "cities": {
+    "milan": "Milan",
+    "naples": "Naples"
+  },
+  "classDetails": "{{title}} - click for details",
+  "closeDescription": "Close the description",
+  "myProposals": "My offerings"
+}

@@ -1,9 +1,15 @@
 
 import { useRef, useState, useCallback, useMemo } from "react";
 import HCaptcha from "@hcaptcha/react-hcaptcha";
+import { useTranslation } from "react-i18next";
+import RichText from "../i18n/RichText.jsx";
 import { ComponentLoading } from "./LoadingFootPrints";
+import { useLocalizedPath, useCurrentLanguage } from "../hooks/useLanguage.js";
 
 export default function ContactForm() {
+  const { t } = useTranslation("contact");
+  const localizePath = useLocalizedPath();
+  const language = useCurrentLanguage();
   const formRef = useRef(null);
   const [status, setStatus] = useState(null);
   const [submited, setSubmited] = useState(false);
@@ -38,8 +44,8 @@ export default function ContactForm() {
     if (!isFormValid || !hcaptchaToken) {
         setLoading(false);
         const message = !isFormValid 
-            ? (consent ? "Si prega di compilare tutti i campi richiesti." : "Devi accettare l'Informativa sulla Privacy per procedere.")
-            : "Si prega di completare il controllo di sicurezza (hCaptcha).";
+            ? (consent ? t("errors.required") : t("errors.consent"))
+            : t("errors.captcha");
         setStatus({ ok: false, message: message });
         return;
       }
@@ -56,15 +62,15 @@ export default function ContactForm() {
       const result = await response.json();
       console.log(result)
     if (result.success) {
-      setStatus({ ok: true, message: "Messaggio inviato con successo!" });
+      setStatus({ ok: true, message: t("form.success") });
       setSubmited(true)
       setFormDataState({ name: '', surname: '', subject: '', email: '', message: '' });
       setTouched({});
     } else {
-      setStatus({ ok: false, message: result.message || "Errore durante l'invio." });
+      setStatus({ ok: false, message: result.message || t("errors.sendFailed") });
     }
     } catch (error) {
-        setStatus({ ok: false, message: "Si è verificato un problema di rete durante l'invio." });
+        setStatus({ ok: false, message: t("errors.network") });
     } finally {
         setLoading(false);
         setHcaptchaToken(null);
@@ -90,39 +96,39 @@ export default function ContactForm() {
         {submited && status?.ok 
         ? (
           <div className="bg-verdeBosque/80 backdrop-blur-xl text-center rounded-3xl py-10">
-            <h2 className="text-2xl font-bold text-white">Messaggio Ricevuto!</h2>
-            <p className="text-white mt-2">Ti risponderemo al più presto. Grazie.</p>
+            <h2 className="text-2xl font-bold text-white">{t("form.receivedTitle")}</h2>
+            <p className="text-white mt-2">{t("form.receivedText")}</p>
           </div>
           ) : (
                 <form ref={formRef} onSubmit={handleSubmit} className="w-full md:w-[80vw] max-w-3xl px-6 md:px-0">
                   <div className="flex flex-col md:flex-row py-0 md:py-2">
                       <div className="flex-1">
-                          <label className="text-base md:text-lg font-light">Nome</label>
+                          <label className="text-base md:text-lg font-light">{t("form.name")}</label>
                           <input type="text" name="name" required 
                             value={formDataState.name} onChange={handleChange} 
                             className={inputClass("name")}/>
                       </div>
                       <div className="flex-1 md:pl-4 py-4 md:py-0">
-                          <label className="text-base md:text-lg font-light">Cognome</label>
+                          <label className="text-base md:text-lg font-light">{t("form.surname")}</label>
                           <input type="text" name="surname" required 
                             value={formDataState.surname} onChange={handleChange}
                             className={inputClass("surname")} />
                       </div>
                   </div>
                   <div className="py-2">
-                    <label className="text-base md:text-lg font-light">Questione</label>
+                    <label className="text-base md:text-lg font-light">{t("form.subject")}</label>
                     <input type="text" name="subject" required 
                       value={formDataState.subject} onChange={handleChange}
                       className={inputClass("subject")}/>
                   </div>
                   <div className="py-2">
-                    <label className="text-base md:text-lg font-light">E-Mail</label>
+                    <label className="text-base md:text-lg font-light">{t("form.email")}</label>
                     <input type="email" name="email" required 
                       value={formDataState.email} onChange={handleChange}
                       className={inputClass("email")}/>
                   </div>
                   <div className="py-2">
-                    <label className="text-base md:text-lg font-light">Messaggio</label>
+                    <label className="text-base md:text-lg font-light">{t("form.message")}</label>
                     <textarea name="message" required 
                         value={formDataState.message} onChange={handleChange} 
                         className={inputClass("message")} />
@@ -130,6 +136,7 @@ export default function ContactForm() {
                   <HCaptcha
                   sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2"
                   reCaptchaCompat={false}
+                  languageOverride={language}
                   onVerify={onVerify} 
                   onExpire={onExpire}
                   /> 
@@ -141,12 +148,18 @@ export default function ContactForm() {
                     onChange={(e) => setConsent(e.target.checked)}
                     className="mt-1 h-4 w-4 rounded border-gray-300" />
                       <span>
-                        Ho letto e accetto i <a href="/terms-of-service" className="underline hover:text-gray-300" target="_blank">Termini e Condizioni</a> e <a href="/privacy-policy" className="underline hover:text-gray-300" target="_blank">l'Informativa sulla Privacy</a> di UMĀ YOGA PROJECT.
+                        <RichText
+                          i18nKey="contact:form.consent"
+                          components={{
+                            terms: <a href={localizePath("/terms-of-service")} className="underline hover:text-gray-300" target="_blank" />,
+                            privacy: <a href={localizePath("/privacy-policy")} className="underline hover:text-gray-300" target="_blank" />,
+                          }}
+                        />
                       </span>
                   </label>
                   <button type="submit" className="btn-scopri border-2 border-claro text-white transition-all duration-500 uppercase my-4 disabled:cursor-not-allowed disabled:hover:none-effect" 
                   disabled={submited || !hcaptchaToken || !isFormValid}>
-                    {loading ? "Inviando..." : "Invia"}
+                    {loading ? t("form.sending") : t("form.send")}
                   </button>
                 </form>)
       }
