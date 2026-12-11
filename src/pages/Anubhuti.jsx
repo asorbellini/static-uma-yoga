@@ -115,7 +115,7 @@ const Proposte = ({info}) => {
                         {info?.books?.map((book) => (
                             <div className="pt-2 md:pt-4">
                                 <div className="flex flex-col sm:flex-row justify-center items-center sm:items-start space-x-3">
-                                    <div className="basis-1/4 justify-items-center">
+                                    <div className="basis-1/4 flex justify-center">
                                         <div className="w-fit h-[40vh] overflow-hidden">
                                             <img src={`${book?.image?.url}`} alt={`${book?.image?.alt}`} loading="lazy" className="h-full md:h-auto lg:h-full aspect-auto rounded-3xl"/>
                                         </div>
@@ -142,9 +142,9 @@ const Proposte = ({info}) => {
                         {info?.podcast &&
                             <div>
                                 <div className="flex flex-col sm:flex-row justify-center  items-center sm:items-start space-x-3">
-                                    <div className="basis-1/4 justify-items-center">
+                                    <div className="basis-1/4 flex justify-center">
                                         <div className="w-fit h-[40vh] sm:h-fit lg:h-[40vh]">
-                                            <img src={`${info?.podcast?.image?.url}`} alt={`${info?.podcast?.images?.alt}`} className="h-full aspect-auto rounded-3xl"/>
+                                            <img src={`${info?.podcast?.image?.url}`} alt={`${info?.podcast?.image?.alt}`} className="h-full aspect-auto rounded-3xl"/>
                                         </div>
                                     </div>
                                     <div className="basis-3/4">
