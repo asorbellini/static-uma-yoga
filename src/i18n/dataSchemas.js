@@ -39,6 +39,8 @@ export const DATA_SCHEMAS = {
       "projects.books[].description[]",
       "projects.books[].image.alt",
     ],
+    // Books published in other languages have a translated title and cover.
+    optional: ["projects.books[].title", "projects.books[].image.url"],
   },
   lastreviews: {
     keyField: "id",

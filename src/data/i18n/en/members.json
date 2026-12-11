@@ -70,7 +70,7 @@
             "After moving to Italy, Tiziano embarked on a path of constant research that led him to study with internationally renowned masters such as \"Michael Margotta\", \"John Strasberg\", \"Omar Galvan\", and with \"Gary Brackett\" of the \"Living Theatre\", immersing himself in a living, radical inquiry into the depths of the psyche, of emotions and of the nature of human beings as sociable and social animals.",
             "His work draws on the intersection of <strong>theater, improvisation and awareness</strong>, in a continuous exploration of what moves within and beyond form.",
             "From this long experience <strong><a href=\"/en/anubhuti\">\"Anubhūti\"</a><strong> was born, an original practice that blends performing arts with inner research. Anubhūti — a Sanskrit word meaning \"experience of mystical unions\" or \"experience that shapes\" — is for Tiziano a laboratory of presence, where body, voice and intuition become gateways to authenticity and transformation.",
-            "In a fragmented world, where humanity has lost its sense of meaning, I semi del nulla opens up like a narrative gateway full of visions, questions and symbols. It is a dystopian novel that does not merely describe a possible future, but invites you to explore the invisible roots of existence, where time stops being linear and becomes inner space.",
+            "In a fragmented world, where humanity has lost its sense of meaning, Seeds from Nothingness opens up like a narrative gateway full of visions, questions and symbols. It is a dystopian novel that does not merely describe a possible future, but invites you to explore the invisible roots of existence, where time stops being linear and becomes inner space.",
             "Today Tiziano leads labs, retreats and workshops in Italy and abroad, together with Alba and Diletta, creating spaces where meditation, authentic expression and connection intertwine as tools for returning to the living essence of the human being."
         ],
         "projects": {
@@ -88,16 +88,17 @@
                         "Anubhūti is a mirror and a guide.",
                         "An invitation to feel what moves between worlds, to recognize the power of mystical union, and to consciously inhabit the process of your own transformation"
                     ],
-                    "image": { "alt": "Anubhūti cover" }
+                    "image": { "url": "/images/Tiziano/AnubhutiCoverEN.webp", "alt": "Anubhūti cover" }
                 },
                 {
                     "type": "Dystopian novel. Symbolic journey. A search for deep time.",
                     "description": [
-                        "In a fragmented world, where humanity has lost its sense of meaning, I semi del nulla opens up like a narrative gateway full of visions, questions and symbols. It is a dystopian novel that does not merely describe a possible future, but invites you to explore the invisible roots of existence, where time stops being linear and becomes inner space.",
+                        "In a fragmented world, where humanity has lost its sense of meaning, Seeds from Nothingness opens up like a narrative gateway full of visions, questions and symbols. It is a dystopian novel that does not merely describe a possible future, but invites you to explore the invisible roots of existence, where time stops being linear and becomes inner space.",
                         "Rich in deep symbols and hidden meanings, this literary journey sows insights in the reader, leading them to reflect on emptiness, on origins, on transformation. Every element – character, event, place – is a fragment of a larger design, a subtle call to something that lives beyond appearances.",
-                        "I semi del nulla is a narrative experience that urges you to look within, to read between the folds of time, to grasp what is about to be born from silence."
+                        "Seeds from Nothingness is a narrative experience that urges you to look within, to read between the folds of time, to grasp what is about to be born from silence."
                     ],
-                    "image": { "alt": "I semi del nulla cover" }
+                    "title": "Seeds from Nothingness",
+                    "image": { "url": "/images/Tiziano/ISemiDelNullaCoverEN.webp", "alt": "Seeds from Nothingness cover" }
                 }
             ]
         }

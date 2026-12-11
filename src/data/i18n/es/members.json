@@ -70,7 +70,7 @@
             "Tras trasladarse a Italia, Tiziano emprende un camino de investigación constante que lo lleva a estudiar con maestros de fama internacional como \"Michael Margotta\", \"John Strasberg\", \"Omar Galvan\", y con \"Gary Brackett\" del \"Living Theatre\", sumergiéndose en una indagación viva y radical de los entresijos de la psique, de las emociones y de la naturaleza del ser humano como animal sociable y social.",
             "Su trabajo se nutre de la intersección entre <strong>teatro, improvisación y conciencia</strong>, en una exploración continua de lo que se mueve dentro y más allá de la forma.",
             "De esta larga experiencia nace <strong><a href=\"/es/anubhuti\">\"Anubhūti\"</a><strong>, una práctica original que fusiona el arte escénico con la búsqueda interior. Anubhūti — palabra sánscrita que significa \"experiencia de uniones místicas\" o \"experiencia que moldea\" — representa para Tiziano un laboratorio de presencia, donde cuerpo, voz e intuición se convierten en puertas de acceso a la autenticidad y a la transformación.",
-            "En un mundo fragmentado, donde la humanidad ha perdido el sentido, I semi del nulla se abre como un umbral narrativo cargado de visiones, preguntas y símbolos. Es una novela distópica que no se limita a describir un futuro posible, sino que invita a explorar las raíces invisibles de la existencia, allí donde el tiempo deja de ser lineal y se convierte en espacio interior.",
+            "En un mundo fragmentado, donde la humanidad ha perdido el sentido, Semillas de la nada se abre como un umbral narrativo cargado de visiones, preguntas y símbolos. Es una novela distópica que no se limita a describir un futuro posible, sino que invita a explorar las raíces invisibles de la existencia, allí donde el tiempo deja de ser lineal y se convierte en espacio interior.",
             "Hoy Tiziano dirige laboratorios, retiros y talleres en Italia y en el extranjero, junto a Alba y Diletta, creando espacios en los que la meditación, la expresión auténtica y las conexiones se entrelazan como herramientas para volver a la esencia viva del ser humano."
         ],
         "projects": {
@@ -88,16 +88,17 @@
                         "Anubhūti es un espejo y una guía.",
                         "Una invitación a sentir lo que se mueve entre los mundos, a reconocer el poder de la unión mística y a habitar conscientemente el proceso de la propia transformación"
                     ],
-                    "image": { "alt": "Portada de Anubhūti" }
+                    "image": { "url": "/images/Tiziano/AnubhutiCoverES.webp", "alt": "Portada de Anubhūti" }
                 },
                 {
                     "type": "Novela distópica. Viaje simbólico. Búsqueda del tiempo profundo.",
                     "description": [
-                        "En un mundo fragmentado, donde la humanidad ha perdido el sentido, I semi del nulla se abre como un umbral narrativo cargado de visiones, preguntas y símbolos. Es una novela distópica que no se limita a describir un futuro posible, sino que invita a explorar las raíces invisibles de la existencia, allí donde el tiempo deja de ser lineal y se convierte en espacio interior.",
+                        "En un mundo fragmentado, donde la humanidad ha perdido el sentido, Semillas de la nada se abre como un umbral narrativo cargado de visiones, preguntas y símbolos. Es una novela distópica que no se limita a describir un futuro posible, sino que invita a explorar las raíces invisibles de la existencia, allí donde el tiempo deja de ser lineal y se convierte en espacio interior.",
                         "Rico en símbolos profundos y significados ocultos, este viaje literario siembra intuiciones en el lector y lo lleva a reflexionar sobre el vacío, sobre el origen, sobre la transformación. Cada elemento – personaje, acontecimiento, lugar – es un fragmento de un diseño más grande, una llamada sutil a algo que vive más allá de las apariencias.",
-                        "I semi del nulla es una experiencia narrativa que invita a mirar hacia dentro, a leer entre los pliegues del tiempo, a captar lo que está a punto de nacer del silencio."
+                        "Semillas de la nada es una experiencia narrativa que invita a mirar hacia dentro, a leer entre los pliegues del tiempo, a captar lo que está a punto de nacer del silencio."
                     ],
-                    "image": { "alt": "Portada de I semi del nulla" }
+                    "title": "Semillas de la nada",
+                    "image": { "url": "/images/Tiziano/ISemiDelNullaCoverES.webp", "alt": "Portada de Semillas de la nada" }
                 }
             ]
         }
